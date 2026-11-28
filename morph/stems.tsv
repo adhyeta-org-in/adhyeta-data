@@ -1,0 +1,136 @@
+stem	gender	samAsa	paradigm	strI	etym	notes
+rAkzasa	m			none		
+nIti	f			none		
+rAkzasa+nIti	f	tatpuruza		none	p025 title: rAkzasanItiH	
+Bakta	m			none		
+samUha	m			none		
+kASI	f			none		
+yAtrA	f			none		
+kASI+yAtrA+arTa	m	tatpuruza		none	p025: kASIyAtrArTaM; last member arTa m (built-in? if not, add row)	
+arTa	m			none		
+araRya	n			none		
+jana	m			none		
+laGu+vinoda	m	tatpuruza		none	p025: laGuvinodaM	
+vinoda	m			none		
+vfkza	m			none		
+garjana	n			none		
+SarIra	n			none		
+kampana	n			none		
+BIti	f			none		
+AhAra	m			none		
+pArSvasTa	mfn		a	TAp		p025: flat fallback; chain needs member sTa (stha) — open question
+agra	n			none		
+sAraNgapARi	m			none		
+kuwumba	n			none		
+kleSa	m			none		
+kuwumba+kleSa	m	tatpuruza		none	p025: kuwumbakleSEH instr pl	
+gaNgA	f			none		
+prARa	m			none		
+anya	mfn			TAp		
+laGu	mfn			TAp		p025: laGu-vinoda (G=Ga, fixed typo)
+lakzaRa	m			none		p052 proper noun: lakzaRo nAma deSaH
+lAvaRa	n			none		p052: lAvaRaM nAma nagaram
+virUpAkza	m			none		p052: virUpAkzaH / virUpAkzAya
+deSa	m			none		p052: deSaH
+nagara	n			none		p052: nagaram / nagare
+prasidDa	m			none		p052: prasidDaM nagaram (adj)
+cora	m			none		p052: corAH
+sUryAsta	m			none		p052 member: sUryAstAnantaraM
+anantara	n			none		p052 member: -anantaraM adverbial
+sUryAsta+anantara	n	tatpuruza		none	p052: sUryAstAnantaraM
+sAyaNkAla	m			none		p052 member: sAyaNkAlAnantaraM (story spelling sAyaN-, kosha-checked)
+sAyaNkAla+anantara	n	tatpuruza		none	p052: sAyaNkAlAnantaraM
+prajA	f			none		p052 member: prajAjanAn
+prajA+jana	m	tatpuruza		none	p052: prajAjanAn acc pl
+Dana	n			none		p052: DanAni
+bala	n			none		p052: balAt
+tAdfS	m			none		p052 probe: native -S paradigms absent (tAdfSI stays UNKNOWN on this row alone)
+tAdfSI	f			none		p052: tAdfSI (real feminine stem; supplied explicitly until tAdfS paradigm exists)
+parisTiti	f			none		p052: parisTitiH
+pradoza	m			none		p052: pradoze (baseline misreads pra+doza)
+svecCA	f			none		p052: svecCayA
+duzkara	m			none		p052: duzkaraH
+pAlaka	m			none		p052 member: nagarapAlakaH
+nagara+pAlaka	m	tatpuruza		none	p052: nagarapAlakaH / nagarapAlaka-
+mArga	m			none		p052 member: nagaramArge; p025 member: mArgamaDye (2.4.26)
+nagara+mArga	m	tatpuruza		none	p052: nagaramArge loc (chain-locative probe, cf. gap F)
+samIpa	n			none		p052: samIpe
+vAsin	m		in	none		p052 member: nagaravAsinaH (-in paradigm probe)
+nagara+vAsin	m	tatpuruza		none	p052: nagaravAsinaH (chain of -in final probe)
+vizaya	m			none		p052: vizayaM
+dina	n			none		p052: dine
+para	m		a	none		p052 probe: parasmin (pronominal -smin trav? tests a-paradigm)
+AjYA	f			none		p052: AjYayA (AjYAyAH baseline only verb/derived)
+vaRij	f			none		p052 probe: vaRijAM (no -j paradigm found)
+bahu	mfn		u	TAp		p025+p052: u-final mfn, paradigm u per validator (empty also validates via inference)
+bahunazwa	n			none		p052: bahunazwam (flat; bahuvrIhi lexicalised)
+pramuKa	m			none		p052 member: nagarapramuKAH
+nagara+pramuKa	m	tatpuruza		none	p052: nagarapramuKAH
+rAjaDAnI	f			none		p052: rAjaDAnIM
+mahArAja	m			none		p052: mahArAjAya (flat; dat tests a-stem -Aya)
+savivara	n			none		p052: savivaraM (flat; sa+vivara lexicalised)
+vivara	n			none		p052 member-check only
+vfttAnta	m			none		p052: vfttAntaM
+patra	n			none		p052: patraM; also patramekaM fusion retest
+nizeDAjYA	f			none		p052: nizeDAjYA (flat compound)
+duzwa	m			none		p052: duzwAnAM
+saduddeSa	m			none		p052: saduddeSaH (flat; sat+uddeSa lexicalised)
+nirbADa	m			none		p052-F1 fix hypothesis for print nirbaDaH (suspect defect); real stem, not print-attested
+nirbanDa	m			none		p052: nirbanDe (already VALID derived — primitive row)
+nyAya	m			none		p052: nyAyaH (baseline misreads ni+Aya)
+anyAya	m			none		p052: anyAyaH (a+nyAya flat)
+niraparADin	m		in	none		p052: niraparADizu (-in loc pl probe)
+aparADin	m		in	none		p052: aparADinAM / aparADizu
+anvita	mfn		a	TAp		p052: anvitA (prefix anu+i kta probe; cf. gap C3)
+Atman	m		an	none		p052: AtmanaH (-an paradigm probe)
+SIGra	mfn		a	TAp		p052: SIGram (adv acc)
+grahaRa	n			none		p052 member: grahaRArTaM
+grahaRa+arTa	m	tatpuruza		none	p052: grahaRArTaM (chain acc probe)
+vyavasTA	f			none		p052: vyavasTAM
+SAnti	f			none		p052: SAntiH
+nirBayatA	f			none		p052: nirBayatA
+maDya	n			none		p025 mArgamaDye; 2.4.26 last member
+mArga+maDya	n	tatpuruza		none		p025 mArgamaDye; 2.4.26 + 4.1.2/6.1.87
+sarva	mfn		sarva	TAp		p025 sarvezAM; open-stem sarva class (1.1.27); gen.pl needs bheda anga_rules cells + rebuild
+grAma	m			none		seed2: grAme
+Siras	n		as	none		seed2: SiraH; -as paradigm
+manas	n		as	none		seed2: manaH
+muKa	n			none		seed2: muKaM
+vArtA	f			none		seed2: vArtAM
+putra	m			none		seed2: putraH/putraM/putrasya
+putrI	f		I	none		seed2: putrI
+kaTA	f			none		seed2: kaTAM
+santoza	m			none		seed2: santozeRa
+kfpA	f			none		seed2: kfpayA
+sAhAyya	n			none		seed2: sAhAyyaM
+mOna	n			none		seed2: mOnaM
+uttara	n			none		seed2: uttaraM
+satya	n			none		seed2: satyaM/satyam
+AScarya	n			none		seed2: AScaryeRa; member of AScarya+cakita
+cakita	mfn		a	TAp		seed2: kta participle-as-adjective; member of chain below
+AScarya+cakita	mfn	tatpuruza		TAp		seed2: AScaryacakitaH
+asamarTa	mfn		a	TAp		seed2: naN lexicalised adjective, flat
+udyukta	mfn		a	TAp		seed2: kta participle-as-adjective, flat
+aNgIkfta	mfn		a	TAp		seed2: kta participle-as-adjective, flat; ktavatu aNgIkftavAn needs engine
+rAtri	f		i	none		seed2: rAtrO
+BUmi	f		i	none		seed2: BUmO
+alpa	mfn		a	TAp		seed2: alpe
+paraspara	m			none		seed2: parasparaM
+tatkzaRa	n			none		seed2: tatkzaRe, flat lexicalised
+govinda	m			none		seed2: proper name
+kfzRa	m			none		seed2: proper name (kRSNa)
+piNgala	m			none		seed2: proper name
+yuvaka	m			none		seed2: yuvakaH
+Danika	m			none		seed2: DanikaH, flat taddhita-lexicalised
+nAvika	m			none		seed2: member of nAvika+nAyaka
+nAyaka	m			none		seed2: member of chain below
+nAvika+nAyaka	m	tatpuruza		none		seed2: nAvikanAyakaH
+vastu	n			none		seed2: vastutaH stem only; -taH needs engine tas
+tAvat	mfn		t	TAp		seed2 probe: tAvat pronominal; t-final paradigm
+sva	mfn		a	TAp		seed2 probe: sva pronominal, Akula-shaped
+uBa	m		a	none		seed2 probe: uBa dual-only pronoun; test uBO
+SrImat	mfn		at	NIp		seed2 probe: matup derivative (single stem); test SrIman
+mahat	mfn		at	NIp		seed2 probe: mahAn/mahatI; at-final
+Bavat	mfn		at	NIp		seed2 probe: BavatI
+ekavAra	m			none		seed2: ekavAraM flat; eka numeral is not a stem-row member
+anyatra	n			none		seed2 probe: flat lexicalised indeclinable (ariMdama rule)
