@@ -10,7 +10,7 @@ The coordinator owns the issue run and talks to the user. It never transcribes o
 ## Input and output
 
 - Issue source: `.processing/samskrta_chandamama/<ISSUE>.pdf`. Render with the tool (300 DPI; `--dpi 400` only if print is illegible at 300 DPI):
-  `python3 .agents/tools/chandamama/render.py <ISSUE> [--dpi N]`
+  `python3 .agents/tools/render.py .processing/samskrta_chandamama/<ISSUE>.pdf .processing/samskrta_chandamama/<ISSUE>/ [--dpi N]`
   This writes `.processing/samskrta_chandamama/<ISSUE>/<NN>.jpg` (`<NN>` = scan sequence, 1-based, no zero-pad), skips pages already rendered, and verifies the count against the PDF. Never hand-roll pdftoppm loops; every agent renders through this script so output is identical every time. and the range index `.processing/samskrta_chandamama/<ISSUE>.story_index` — one story start page per line, `#` comments allowed. Each story runs from its start page to the page before the next start; the last runs to the last scan JPG. (Count JPGs for the issue end; never trust memory.)
 - Sansar drafts: after render, batch-transcribe the issue once (`sansar-ocr` on PATH — training-matched preprocessing: margin-trim, ≤1.8 MP, thinking off, greedy): `sansar-ocr --batch 4 --out_dir .processing/samskrta_chandamama/<ISSUE>/draft/ .processing/samskrta_chandamama/<ISSUE>/*.jpg`. This writes `draft/<NN>.txt` per scan. Drafts are disposable keystrokes for Phase A (verified word-by-word per chandamama-extract); never edited, never gated, never compiled. Torch output is not bit-stable across runs on ROCm (one glyph wobbled between identical runs in testing) — harmless for drafts, never treat them as ground truth.
 - Run log: `.processing/logs/<RUN>/` created once per issue run, `<RUN>` = `<YYYYMMDD_HHMM>_samskrta_chandamama_<issue>` (e.g. `.processing/logs/20261114_0930_samskrta_chandamama_1985_04/`). Pass this path to every story-agent. Create it before dispatching; workers create it if absent (same path — harmless).
@@ -29,8 +29,8 @@ The coordinator owns the issue run and talks to the user. It never transcribes o
 
 ## Gates (story files only, never scattered sidecars)
 
-- Extract gate: `python3 .agents/tools/chandamama/lint.py --phase extract --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — verdicts rejected; the only legitimate residuals are notes-only (paired-continuation notes, unbalanced print quotes kept as seen).
-- Proofread gate: `python3 .agents/tools/chandamama/lint.py --phase proofread --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — re-run after Phase B amends; every error fixed, every note dispositioned in the report.
+- Extract gate: `python3 .agents/tools/amd_lint.py --phase extract --house-words चन्दमामा,चन्द्रमामा,चंदमामा,VEERA,CHITRA,Jaya --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — verdicts rejected; the only legitimate residuals are notes-only (paired-continuation notes, unbalanced print quotes kept as seen).
+- Proofread gate: `python3 .agents/tools/amd_lint.py --phase proofread --house-words चन्दमामा,चन्द्रमामा,चंदमामा,VEERA,CHITRA,Jaya --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — re-run after Phase B amends; every error fixed, every note dispositioned in the report.
 - After Phase B, only the proofread gate must pass. The extract gate necessarily fails once `{del:}`/`{ins:}` verdicts land and is not re-run as a gate.
 - Re-run with `--json` when feeding findings to another tool.
 - Run gates exactly as documented here, flags included; never improvise or normalize the command line (a dropped flag can turn a red gate green or crash the tool — test verbatim).
@@ -42,6 +42,6 @@ The coordinator owns the issue run and talks to the user. It never transcribes o
 
 ## Finalize
 
-- Verify counts: every story_index start has one `p<START>.md`; every story file passes `--phase proofread --story`; every story has its `<START>-proofread-report.md` with `## Applied` where accepted.
+- Verify counts: every story_index start has one `p<START>.md`; every story file passes the proofread gate (same `--house-words` as above); every story has its `<START>-proofread-report.md` with `## Applied` where accepted.
 - Spot-read one mid-issue page and report file count, total bytes, and residual uncertainties as transcribed-as-seen with the block used.
 - Every linter note across the issue needs a disposition in the final report: accepted print-faithful (with reason) or fixed via block. A green gate with unreviewed notes is not done. A failed batch leaves no partial page sections behind (agents write only complete sections); re-run the same range to continue after the last complete `{pgb}`.

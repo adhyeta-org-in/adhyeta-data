@@ -1,6 +1,6 @@
 # OCR artifacts and orthography
 
-Read this after running `.agents/tools/sanskrit/scan.py orth`. The scanner catches character-level defects. This file covers what it cannot: confusable letters, dropped signs, and spelling rules that are mechanical enough to check by eye.
+Read this after running `.agents/tools/scan.py orth`. The scanner catches character-level defects. This file covers what it cannot: confusable letters, dropped signs, and spelling rules that are mechanical enough to check by eye.
 
 ## Contents
 

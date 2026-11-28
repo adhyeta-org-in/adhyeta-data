@@ -1,4 +1,4 @@
 # TODO
 
-- Morphology tool for proofreader
-- Dict tool for proofreader
+- [x] Morphology tool for proofreader
+- [x] Dict tool for proofreader

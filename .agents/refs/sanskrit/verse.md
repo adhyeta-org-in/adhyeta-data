@@ -12,7 +12,7 @@ If you are unsure, run the scanner on the passage. A single danda-terminated sen
 
 ## Running the scanner
 
-Put only the verse into a file and run `python3 .agents/tools/sanskrit/scan.py meter verse.txt`. For each segment (split at `।` / `॥`) the scanner returns the syllable count, the laghu-guru pattern (`L` / `G`), possible meter names from the count, and notes on anuṣṭubh pathyā. A segment of 8, 16 or 32 syllables gets the anuṣṭubh check.
+Put only the verse into a file and run `python3 .agents/tools/scan.py meter verse.txt`. For each segment (split at `।` / `॥`) the scanner returns the syllable count, the laghu-guru pattern (`L` / `G`), possible meter names from the count, and notes on anuṣṭubh pathyā. A segment of 8, 16 or 32 syllables gets the anuṣṭubh check.
 
 The scanner is a counting tool, not a metrist. It follows these rules, so check its output against them when a result surprises you:
 

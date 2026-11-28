@@ -1,6 +1,6 @@
-# Chandamama blocks (closed vocabulary)
+# AMD blocks (closed vocabulary)
 
-The `{...}` blocks of Chandamama ideal Markdown: form and meaning. The linter rejects anything else.
+The `{...}` blocks of Adhyeta Markdown: form and meaning. The linter rejects anything else. Paginated sources use the full set; non-paginated sources omit page/column markers (`{pb}`, `{pc}`, `{wb}`, `{pgb}`, `{x-com:layout:}`) and keep title, paragraphs, metadata and verdict blocks.
 
 - `{pb}` — para-break witness, bare, closing every asserted break in both single and double column modes (column turns mid-section, page turns at section end). A following `{pc}` means the paragraph continues across the break (spaced join); a fresh opening — indented new paragraph, title, or story break — means a clean paragraph break at the edge. Only `{...}` blocks or whitespace may follow it inside the paragraph, never bare text. E.g. `कुत्र{pb}` continuing as `{pc}गच्छति इति अहं तु न जानामि।`; `दत्तवान्।{pb}` clean break.
 - `{pgb}` / `{pgb: १३}` — page-end marker, always the last token of the page section, after footers (`...{pb}{pgb: ८}`, `{author: श्वेता}{pgb}`). The value is the printed folio in Devanagari numerals where visible, else bare `{pgb}`. It says *this page ends here*; `{pb}` says *what the paragraph does here*. Never mid-section.

@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Lint a Chandamama story file (merged story: page spans closed by {pgb}).
+"""Lint an AMD file (Adhyeta Markdown: `{...}` blocks; paginated sources
+close page spans with {pgb}, non-paginated sources omit page markers).
 
 Usage:
-  python3 lint.py [--json] [--phase extract|proofread] <story.md>
-  python3 lint.py --refresh-joints <story.md>   # rewrite ## Joints from edge markers
+  python3 amd_lint.py [--json] [--phase extract|proofread] [--house-words w1,w2] <story.md>
+  python3 amd_lint.py --refresh-joints <story.md>   # rewrite ## Joints from edge markers
+
+--house-words names house furniture stripped, never transcribed
+(e.g. a magazine name in spaced letterhead); generic runs omit it.
 
 Quote model (straight quotes only): the printer's doubled single-quote
 '' is transcribed as one "; an avagraha ' inside a word (as in कोऽपि)
@@ -19,10 +23,11 @@ import sys
 import unicodedata
 from collections import OrderedDict
 
-# Closed vocabulary mirrors .agents/refs/chandamama-blocks.md — update together.
+# Closed vocabulary mirrors .agents/refs/amd-blocks.md — update together.
 CLOSED = ("pb", "wb", "pc", "pgb", "del", "ins", "author", "note", "category", "misc", "sug-ins", "sug-del", "x-com", "x-missing", "x-illegible")
-MAGAZINE_NOSPACE = {"चन्दमामा", "चन्द्रमामा", "चंदमामा"}
-ILLUSTRATOR = {"VEERA", "CHITRA", "Jaya"}
+# House furniture words (letterhead, illustrator credits): stripped, never
+# transcribed. Empty by default; a house passes its own via --house-words.
+HOUSE_WORDS = set()
 BLOCK_RE = re.compile(r"\{([^{}]*)\}")
 UNICODE_PUNCT = {"—": "use triple-dash", "–": "use triple-dash", "…": "use three-dots", "‘": "use ascii-quote", "’": "use ascii-quote", "“": "use ascii-dquote", "”": "use ascii-dquote"}
 
@@ -136,21 +141,24 @@ def check_quotes(text, is_first_body, is_last_para):
 def check_furniture(text):
     errors = []
     body = deblock(text)
+    nospace_house = {re.sub(r"[\s०-९0-9]+", "", w) for w in HOUSE_WORDS}
+    ascii_house = [w for w in HOUSE_WORDS if re.fullmatch(r"[A-Za-z]+", w)]
     for ln in body.split("\n"):
-        if ln.strip() and re.sub(r"[\s०-९0-9]+", "", ln.strip()) in MAGAZINE_NOSPACE:
-            errors.append("furniture-leak magazine-name (strip it, never transcribe)")
+        if ln.strip() and re.sub(r"[\s०-९0-9]+", "", ln.strip()) in nospace_house:
+            errors.append("furniture-leak house-word (strip it, never transcribe)")
     stripped = body.strip()
     if stripped and re.fullmatch(r"[०-९0-9 \t]+", stripped):
         errors.append("bare-numeral-para (page furniture, strip it)")
-    m = re.search(r"\b(VEERA|CHITRA|Jaya)\b", body)
-    if m:
-        errors.append("illustrator-word %s (strip it)" % m.group(1))
+    if ascii_house:
+        m = re.search(r"\b(%s)\b" % "|".join(re.escape(w) for w in ascii_house), body)
+        if m:
+            errors.append("house-word %s (strip it)" % m.group(1))
     for m in BLOCK_RE.finditer(text):
         inner = m.group(1)
         if ":" in inner:
             kind, _, val = inner.partition(":")
-            if kind.strip() == "misc" and re.sub(r"[\s०-९0-9]+", "", val.strip().strip("\"'")) in MAGAZINE_NOSPACE:
-                errors.append("furniture-in-misc (magazine name must be stripped, not kept)")
+            if kind.strip() == "misc" and re.sub(r"[\s०-९0-9]+", "", val.strip().strip("\"'")) in nospace_house:
+                errors.append("furniture-in-misc (house word must be stripped, not kept)")
     return errors
 
 
@@ -485,13 +493,21 @@ def fmt_para(p):
 
 
 def main():
+    global HOUSE_WORDS
     raw = sys.argv[1:]
     as_json = "--json" in raw
+    if "--house-words" in raw:
+        i = raw.index("--house-words")
+        if i + 1 >= len(raw) or raw[i + 1].startswith("--"):
+            print("usage: amd_lint.py [--house-words w1,w2] ...", file=sys.stderr)
+            sys.exit(2)
+        HOUSE_WORDS = {w.strip() for w in raw[i + 1].split(",") if w.strip()}
+        raw = raw[:i] + raw[i + 2:]
     phase = None
     if "--phase" in raw:
         i = raw.index("--phase")
         if i + 1 >= len(raw) or raw[i + 1].startswith("--"):
-            print("usage: lint.py [--json] [--phase extract|proofread] <story.md>", file=sys.stderr)
+            print("usage: amd_lint.py [--json] [--phase extract|proofread] <story.md>", file=sys.stderr)
             sys.exit(2)
         phase = raw[i + 1]
         if phase not in ("extract", "proofread"):
@@ -506,15 +522,15 @@ def main():
     args = [a for a in raw if a != "--json"]
     if refresh:
         if len(args) != 1 or os.path.isdir(args[0]):
-            print("usage: lint.py --refresh-joints <story.md> (rewrites ## Joints from edge markers)", file=sys.stderr)
+            print("usage: amd_lint.py --refresh-joints <story.md> (rewrites ## Joints from edge markers)", file=sys.stderr)
             sys.exit(2)
         sys.exit(refresh_joints(args[0]))
     if not args:
-        print("usage: lint.py [--json] [--phase extract|proofread] <story.md>", file=sys.stderr)
+        print("usage: amd_lint.py [--json] [--phase extract|proofread] <story.md>", file=sys.stderr)
         sys.exit(2)
     path = args[0]
     if os.path.isdir(path):
-        print("usage: lint.py [--json] [--phase extract|proofread] <story.md> (single story file, not a directory)", file=sys.stderr)
+        print("usage: amd_lint.py [--json] [--phase extract|proofread] <story.md> (single story file, not a directory)", file=sys.stderr)
         sys.exit(2)
     results, findings = lint_story(path, phase)
     if as_json:

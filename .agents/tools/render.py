@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Render an issue PDF to scan JPGs (one per page).
+"""Render a PDF to scan JPGs (one per page).
 
 Usage:
-  python3 render.py <ISSUE> [--dpi N] [--force]
+  python3 render.py <pdf> <outdir> [--dpi N] [--force]
 
-Renders `.processing/samskrta_chandamama/<ISSUE>.pdf` to `.processing/samskrta_chandamama/<ISSUE>/<NN>.jpg`
-(`<NN>` = scan sequence, 1-based, no zero-pad) via pdftoppm. Skips pages
-already rendered unless --force. Verifies the count against pdfinfo when
-available. Paths resolve from the repo root regardless of cwd.
+Renders `<pdf>` to `<outdir>/<NN>.jpg` (`<NN>` = scan sequence, 1-based,
+no zero-pad) via pdftoppm. Skips pages already rendered unless --force.
+Verifies the count against pdfinfo when available.
 """
 
 import os
@@ -16,9 +15,6 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
-
-ROOT = Path(__file__).resolve().parents[3]
-
 
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -39,16 +35,14 @@ def main():
     if "--dpi" in args:
         i = args.index("--dpi")
         if i + 1 >= len(args):
-            print("usage: render.py <ISSUE> [--dpi N] [--force]", file=sys.stderr)
+            print("usage: render.py <pdf> <outdir> [--dpi N] [--force]", file=sys.stderr)
             sys.exit(2)
         dpi = int(args[i + 1])
         args = args[:i] + args[i + 2:]
-    if len(args) != 1:
-        print("usage: render.py <ISSUE> [--dpi N] [--force]", file=sys.stderr)
+    if len(args) != 2:
+        print("usage: render.py <pdf> <outdir> [--dpi N] [--force]", file=sys.stderr)
         sys.exit(2)
-    issue = args[0]
-    pdf = ROOT / ".processing" / "samskrta_chandamama" / (issue + ".pdf")
-    outdir = ROOT / ".processing" / "samskrta_chandamama" / issue
+    pdf, outdir = Path(args[0]), Path(args[1])
     if not pdf.is_file():
         print("no such PDF: %s" % pdf, file=sys.stderr)
         sys.exit(1)
@@ -56,7 +50,7 @@ def main():
         print("pdftoppm not found (install poppler-utils)", file=sys.stderr)
         sys.exit(1)
     outdir.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix=issue + "-") as tmp:
+    with tempfile.TemporaryDirectory(prefix=outdir.name + "-") as tmp:
         prefix = os.path.join(tmp, "page")
         run(["pdftoppm", "-r", str(dpi), "-jpeg", str(pdf), prefix])
         rendered, skipped = 0, 0

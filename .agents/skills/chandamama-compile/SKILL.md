@@ -23,9 +23,9 @@ Post-nod step of the chandamama-issue workflow (depends on chandamama-issue: its
 - Keep: held `{sug-…}` as print, user-facing `{x-com:}`, and all `{pb}`/`{pc}`/`{wb}`/`{pgb}` markers (never strip joins).
 - Rejections: drop with reason in `## Applied`, do not re-investigate.
 - Then, verbatim in this order:
-  1. `python3 .agents/tools/chandamama/lint.py --refresh-joints .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — abort the range if the `## Joints` content changes (verdict application never moves markers across chunks).
-  2. `python3 .agents/tools/chandamama/lint.py --phase proofread --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — must be green (final).
-  3. `python3 .agents/tools/chandamama/lint.py --phase extract --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — must be green (all verdicts consumed; held `{sug-…}` is extract-legal).
+  1. `python3 .agents/tools/amd_lint.py --refresh-joints .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — abort the range if the `## Joints` content changes (verdict application never moves markers across chunks).
+  2. `python3 .agents/tools/amd_lint.py --phase proofread --house-words चन्दमामा,चन्द्रमामा,चंदमामा,VEERA,CHITRA,Jaya --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — must be green (final).
+  3. `python3 .agents/tools/amd_lint.py --phase extract --house-words चन्दमामा,चन्द्रमामा,चंदमामा,VEERA,CHITRA,Jaya --story .processing/samskrta_chandamama/<ISSUE>/p<START>.md` — must be green (all verdicts consumed; held `{sug-…}` is extract-legal).
 - Append `## Applied` to the report (once — skip if already present): accepted list, dropped holds + reasons, and both gate outputs.
 
 ## Do not

@@ -43,7 +43,7 @@ The coordinator supplies a torch sansar draft per scan page (`draft/<NN>.txt`: m
 
 Record marks as seen; never normalize, upgrade, or supply. Quote sorts are era-dated house style: 1980s–early-90s Chandamama prints `‘‘...’’` (low double open, high double close) for reported speech; DTP standardizes marks from the mid/late-90s, so never project later conventions backwards. Two comma strokes are one mark — transcribe `''` as `"` (open) and `’’` as `"` (close), never re-split into a mixed `"'`/`'"` pair. ONE stroke where the era standard expects two is genuinely ambiguous (true single vs dropped second stroke): transcribe the single `'` as seen and flag it (`{sug-ins:'}` after the mark, or `{x-com:}`), never upgrade it silently. Sort is semantic and stable across eras: doubles mark spoken conversation, singles mark thought (interior monologue, the thought-bubble) or conversation nested inside conversation. An opening mark must close with the same mark and nesting is only `SQ DQ ... DQ SQ` or `DQ SQ ... SQ DQ` (a `"` cannot follow a `"`, an SQ cannot follow an SQ, pairs never cross). The Devanagari avagraha is always U+093D `ऽ` (as in कोऽपि), never ASCII `'`. An isolated mark that could be a speck, a danda fragment, or a quote is verified at 3x or tighter; what stays ambiguous is omitted as print noise only when clearly detached, else marked `{x-illegible: possible quote mark}`. Unbalanced print quotes are kept as seen — the gate reports them as notes-only residuals and Phase B rules on them. Do not record `{sug-ins:}` or `{sug-del:}` quote marks at a `{pb}` edge; the `{pc}` continuation holds the mate. (Phase B's readability rule lives in chandamama-proofread and nowhere else.)
 
-## Blocks (closed vocabulary lives in `.agents/refs/chandamama-blocks.md`; the linter rejects anything else)
+## Blocks (closed vocabulary lives in `.agents/refs/amd-blocks.md`; the linter rejects anything else)
 
 - Transcription emits structural, `x-`, author/note/category/misc, `{sug-…}`, and `{x-com:}` blocks — never `{del:}`/`{ins:}` verdicts (the extract gate rejects them).
 - `{pb}` with a following `{pc}` means the paragraph continues (spaced join, `{wb}{pc}` solid); with a fresh opening it means a clean paragraph break at the edge. Only `{...}` blocks or whitespace may follow a joint marker inside the paragraph, never bare text.
@@ -52,7 +52,7 @@ Record marks as seen; never normalize, upgrade, or supply. Quote sorts are era-d
 
 ## Lint and verify
 
-- After each page section: `python3 .agents/tools/chandamama/lint.py --refresh-joints <story.md>`, then `python3 .agents/tools/chandamama/lint.py --phase extract --story <story.md>`. Exit 0 is the gate.
+- After each page section: `python3 .agents/tools/amd_lint.py --refresh-joints <story.md>`, then `python3 .agents/tools/amd_lint.py --phase extract --house-words चन्दमामा,चन्द्रमामा,चंदमामा,VEERA,CHITRA,Jaya --story <story.md>`. Exit 0 is the gate.
 - Fix every error. Legitimate residuals are notes-only: paired-continuation notes (`{pb}`/`{pc}` joins confirmed both sides) and crop-verified print quirks (unbalanced print quotes kept as seen). A green gate with unreviewed notes is not done — carry each residual in context into Phase B as a ruling task.
 - Spot-check `head -c 400` of the story file (Devanagari + heading = good).
 
