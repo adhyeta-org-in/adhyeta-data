@@ -21,7 +21,7 @@ Stems are universal, not story-specific. The checked-in master lives at `morph/s
 
 `bheda build --stems morph/stems.tsv --stems /tmp/<task>.tsv -o /tmp/<task>.bfd`
 
-If the master does not exist yet (pre-seed pilot), build from the draft alone: `bheda build --stems /tmp/<task>.tsv -o /tmp/<task>.bfd` — one `--stems` file satisfies the build.
+If no checked-in master exists yet, build from the draft alone: `bheda build --stems /tmp/<task>.tsv -o /tmp/<task>.bfd` — one `--stems` file satisfies the build.
 
 New rows start in the draft. When the draft validates and the findings are adjudicated, promote its rows to master (dedupe on row identity: surface, components, samAsa, gender, paradigm, strI). Prioritise with `python3 tools/words_tsv.py <srcdir> <out>`: most frequent uncovered words first. Common nouns and adjectives belong in master; keep house rules for the never-ending tail (proper names, compounds) in the skill's promotion notes, not in per-task memory.
 
@@ -57,14 +57,14 @@ The manual procedure below is what the wrapper implements; follow it only when t
 
 ### Step 3: Stems loop
 
-Every UNKNOWN is one of four things, in this order: (a) your typo in the draft (check Devanagari→SLP1 first — `lagu` for `laGu` parses as nothing and blames the engine); (b) a missing stem row — author it (`bheda data validate --stems` before every build; `strI` is mandatory, `+`-chain members must each resolve); (c) a missing built-in or engine rule — record it in the known-gaps list, never work around it with a fake row; (d) a genuine text defect. Rebuild and re-run after (b); the residual UNKNOWN list is the triage input, not the report.
+Every UNKNOWN is one of four things, in this order: (a) your own typo in the draft — check Devanagari→SLP1 first (a single-letter confusion parses as nothing and blames the engine); (b) a missing stem row — author it (`bheda data validate --stems` before every build; `strI` is mandatory, `+`-chain members must each resolve); (c) a missing built-in or engine rule — record it in `.agents/refs/sanskrit/oracle-notes.md`, never work around it with a fake row; (d) a genuine text defect. Rebuild and re-run after (b); the residual UNKNOWN list is the triage input, not the report.
 
 ### Step 4: Interpret each token
 
 - A one-pada analysis is a whole word. Multiple padas mean a fused phrase or samāsa — read each pada's lemma, pos and feats.
 - Never collapse to the first analysis: outputs are deterministic but unranked, and duplicates are removed while formally distinct readings are all kept (`eva` carries a verb reading beside the particle; that is by design, not a bug).
 - A diagnostic or empty analysis means no parse exists; use it with the context to decide the category (OCR, orthography, morphology, sandhi).
-- Known-gap classes (recheck against the bheda version in use; the list shrinks as the engine moves). Rulings from the bheda developer on the p025 report live in `.scratch/bheda_gap_p025/bheda-gap-report-p025.md` with the p052 addendum — do not re-derive them. Standing dispositions at engine v1: avyaya holes (`sma`, `cet`, `yugapat`, `uccEH`, `anantaraM`, `SanEH`), fused indefinites (`kaScana`, `kecana`), lyap of gam, `apa`+`Ikz` sandhi, `tas`-taddhita, partial `sarva` paradigm, and finite `muc` were all open at engine v1 format 7 — record, never work around with fake rows. Landed in the engine during the 1985_01 pilot (re-verify if the binary changed): avyaya rows (`sma`, `cet`, `yugapat`, `uccEH`, `anantaraM`, `SanEH`), fused indefinites (`kaScana`, `kecana`), lyap of gam (`Agatya`), `a`+`I`/`U` sandhi (`apekzate`), `sarva` gen.pl cells (needs the caller `sarva mfn / sarva` row too). Still pending: `tas`-taddhita (`vfkzataH`), `nUm` for muc (`muYcAmi`, `muYcatu`), Ṇic+ktavatu (`leKitavAn`). Caller-side: `sarva mfn / sarva` stem row, neuter-final `+` chains (add members + chain; gender/paradigm inherit from the last member). Non-bugs: `aIkzat` is correctly UNKNOWN (īkṣ is ātmanepada-only; the laṅ form is `aIkzata`, VALID); `muYcasva` parsing as a verb is a false friend from a different root (`muYc` 1 ātm), not evidence that `muc` 6 ubh works.
+- Known gaps: consult the version-pinned list in `.agents/refs/sanskrit/oracle-notes.md` (re-verify it when the binary changes). A hit there is a recorded limitation, not a finding — note it and move on. A miss that survives the stems loop is either a text defect or a new gap: report the former, record the latter in the notes file with a repro token.
 
 ### Step 5: Grammar pass
 

@@ -14,7 +14,7 @@ Reference material, not skills: read by path whenever a skill points at it, neve
 
 - `amd-blocks.md` — the closed `{...}` block vocabulary (form and meaning) shared by the Chandamama skills.
 - `chandamama/1984_04/` — example story: scan JPGs plus the Phase A (`p01.extract.md`) and Phase B (`p01.proofread.md`) story files, versioned with the skills.
-- `sanskrit/` — generic Sanskrit proofreading references (`error-taxonomy`, `prose-checks`, `ocr-and-orthography`, `report-format`, `verse`) shared by `sanskrit-proofread` and `chandamama-proofread`.
+- `sanskrit/` — generic Sanskrit proofreading references (`error-taxonomy`, `prose-checks`, `ocr-and-orthography`, `report-format`, `verse`, `oracle-notes`) shared by `sanskrit-proofread` and `chandamama-proofread`. `oracle-notes` is version-pinned working notes (re-verify on engine change), not procedure.
 
 ## Tools (`.agents/tools`)
 
