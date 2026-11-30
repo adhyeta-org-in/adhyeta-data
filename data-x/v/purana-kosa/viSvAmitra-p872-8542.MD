@@ -54,26 +54,8 @@
 
 एतानि वचनानि श्रुत्वा चन्द्रमती तत् स्थानम् धाविता, यत्र तस्याः पुत्रस्य मृतम् शरीरम् पतितम्। विषेण नीलीभूतमुखशरीरः पुत्रः तृणेषु मृतः स्तब्धः च शयितः। तया विद्युतः प्रकाशे तत् मुखम् दृष्टम्। सा उच्चैः रुदिता। तत् क्रन्दनम् श्रुत्वा समीपस्थगृहस्थाः जनाः तत् स्थानम् धाविताः। चन्द्रमत्या तेषाम् प्रश्नानाम् किमपि उत्तरम् न दत्तम्। कैश्चित् सा पिशाची मता। कैश्चित् तस्याः वधः इष्टः। कैश्चित् सा केशेषु गृहीता। कैश्चित् सा ताडिता। अन्ते तैः सा रज्ज्वा बद्धा श्मशानम् च कृष्टा। तैः तत्र स्थितः हरिश्चन्द्रः तस्याः खण्डशः छेदनाय उक्तः। तेन स्त्रीवधः अस्वीकृतः। तत् स्थानम् आगतेन चाण्डालराजेन हरिश्चन्द्राय विशालम् खड्गम् दत्त्वा सः तस्याः खण्डशः छेदनाय पुनः पुनः उक्तः। चन्द्रमत्या हरिश्चन्द्रेण च परस्परस्य अभिज्ञानम् न अभूत्। अन्ते स्वामिनः आज्ञाभङ्गम् कठिनम् मत्वा हरिश्चन्द्रेण ताम् छेत्तुम् खड्गः उत्क्षिप्तः।
 
-<div n="NI"/>Then Candramatī shouted. “You outcaste. My son is
-lying dead on the bank of the Ganges near this town.
-Let me bring his body and cremate it. Allow me this
-much time. After that I will come and sit here to be
-[Page875-b+ 65]
-cut into pieces by you.” Hariścandra agreed to it. Crying
-all the way Candramatī went to the bank of the Ganges
-and brought the dead body of her son to the cremation
-place. Seeing her pitiable condition Hariścandra went
-close to the dead body and removing the shroud looked
-at the corpse. Because of poison the body of the child
-was blue and ugly and as Hariścandra and Candramatī
-had undergone so thorough a change they did not
-recognize each other. But from her lamentation and
-talk, he understood that the woman was his wife
-Candramatī. He also cried aloud. Candramatī recogniz-
-ed her husband. Still Hariścandra said that if the
-child was cremated without collecting the usual fee, it
-would be deceiving his master. At last both of them
-decided to commit suicide before the night ended.
+ततः चन्द्रमती उच्चैः आक्रन्दिता। चन्द्रमती - “हे चाण्डाल। अस्य नगरस्य समीपे गङ्गा-तटे मम पुत्रः मृतः शेते। अहम् तस्य शरीरम् आनयानि, तत् च दहानि। माम् एतावन्तम् कालम् अनुमन्यस्व। ततः परम् अहम् आगत्य त्वया खण्डशः छिन्ना भवितुम् अत्र उपवेक्ष्यामि।” हरिश्चन्द्रेण तत् अङ्गीकृतम्। मार्गे सर्वत्र रुदत्या चन्द्रमत्या गङ्गा-तटम् गतया स्वपुत्रस्य मृतम् शरीरम् श्मशानम् आनीतम्। तस्याः दयनीयाम् अवस्थाम् दृष्ट्वा मृतशरीरस्य समीपम् गतेन हरिश्चन्द्रेण आच्छादनवस्त्रम् अपसार्य शवः दृष्टः। विषेण शिशोः शरीरस्य नीलत्वात् कुरूपत्वात् हरिश्चन्द्रस्य चन्द्रमत्याः च एतादृशात् पूर्ण-परिवर्तनात् च ताभ्याम् परस्परम् न अभिज्ञातम्। किन्तु तस्याः विलापात् वचनात् च सा स्त्री स्वपत्नी चन्द्रमती इति तेन ज्ञातम्। सः अपि उच्चैः रुदितः। चन्द्रमत्या स्वपतिः अभिज्ञातः। तथापि, यदि नियतम् शुल्कम् अगृहीत्वा बालकस्य दाहः क्रियेत, तर्हि सा स्वामिनः वञ्चना स्यात् इति हरिश्चन्द्रेण उक्तम्। अन्ते ताभ्याम् उभाभ्याम् रात्रिसमाप्तेः पूर्वम् आत्महत्या निश्चिता।
+
 <div n="NI"/>Without loss of time Hariścandra gathered half-burned
 fire-wood, and built a pile big enough to burn the
 child's body and for them to jump into it. He laid the
@@ -92,6 +74,7 @@ at the return of their King and queen. After that Rohita
 was anointed as the King of Ayodhyā and the Devas
 went with Hariścandra to heaven. (Devī Bhāgavata,
 Skandha 7).
+
 <div n="NI"/>6) {%Viśvāmitra and the brothers Rāma and Lakṣmaṇa.%} See
 under Rāma, Paras 5, 6, 7 and 8.
 <div n="NI"/>7) {%Weapon Training.%} Viśvāmitra had proficiency in wield-
