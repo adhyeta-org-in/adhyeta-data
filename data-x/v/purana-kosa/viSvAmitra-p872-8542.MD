@@ -52,23 +52,7 @@
 
 चन्द्रमत्या स्वपुत्रशवं गत्वा द्रष्टुम् अनुमतिः सनिर्बन्धं प्रार्थिता। तेन न केवलं तत्पुत्रशवदर्शनानुमतिः प्रत्याख्याता, अपि तु सा ताडिता अपि। सा साश्रु स्वकार्येषु प्रवृत्ता। रात्रिः अभूत्। ब्राह्मणः भुक्त्वा स्वप्तुं शयितः। चन्द्रमती तत्पादमूले तज्जङ्घे संवाहयन्ती उपविष्टा। आसन्ने अर्धरात्रे तेन पाषाणहृदयेन वृद्धेन ब्राह्मणेन उक्तम्। “अधुना त्वं गन्तुं शक्नोषि। अन्त्यक्रियां समाप्य प्रभातात् प्राक् प्रत्यागच्छ। तव नित्यं प्रातःकार्यम् अकृतं न स्यात्। तथा चेत् त्वं परिणामं जानासि।”
 
-<div n="NI"/>Hearing these words, Candramatī ran to the place
-where the dead body of her son lay. The son lay on the
-grass dead and stiff, with the face and body turned blue
-due to poison. She saw that face in the flash of a light-
-ning. She cried aloud. Hearing the cry people of the
-neighbouring houses ran to the spot. Candramatī did
-not give any reply to their questions Some thought her
-to be a ghost. Some wanted to kill her. Some caught
-her by the hair. Some struck at her. At last they tied
-her with a rope and dragged her to the funeral place.
-They asked Hariścandra who was standing there, to
-cut her into pieces. He refused to kill a woman. The
-outcaste King came there and giving Hariścandra a big
-sword asked him again and again to cut her into pieces.
-Candramatī and Hariścandra did not recognize each
-other. At last, finding it difficult to disobey his master,
-Hariścandra raised the sword to cut her.
+एतानि वचनानि श्रुत्वा चन्द्रमती तत् स्थानम् धाविता, यत्र तस्याः पुत्रस्य मृतम् शरीरम् पतितम्। विषेण नीलीभूतमुखशरीरः पुत्रः तृणेषु मृतः स्तब्धः च शयितः। तया विद्युतः प्रकाशे तत् मुखम् दृष्टम्। सा उच्चैः रुदिता। तत् क्रन्दनम् श्रुत्वा समीपस्थगृहस्थाः जनाः तत् स्थानम् धाविताः। चन्द्रमत्या तेषाम् प्रश्नानाम् किमपि उत्तरम् न दत्तम्। कैश्चित् सा पिशाची मता। कैश्चित् तस्याः वधः इष्टः। कैश्चित् सा केशेषु गृहीता। कैश्चित् सा ताडिता। अन्ते तैः सा रज्ज्वा बद्धा श्मशानम् च कृष्टा। तैः तत्र स्थितः हरिश्चन्द्रः तस्याः खण्डशः छेदनाय उक्तः। तेन स्त्रीवधः अस्वीकृतः। तत् स्थानम् आगतेन चाण्डालराजेन हरिश्चन्द्राय विशालम् खड्गम् दत्त्वा सः तस्याः खण्डशः छेदनाय पुनः पुनः उक्तः। चन्द्रमत्या हरिश्चन्द्रेण च परस्परस्य अभिज्ञानम् न अभूत्। अन्ते स्वामिनः आज्ञाभङ्गम् कठिनम् मत्वा हरिश्चन्द्रेण ताम् छेत्तुम् खड्गः उत्क्षिप्तः।
 
 <div n="NI"/>Then Candramatī shouted. “You outcaste. My son is
 lying dead on the bank of the Ganges near this town.
