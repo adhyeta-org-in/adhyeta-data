@@ -134,3 +134,120 @@ mahat	mfn		at	NIp		seed2 probe: mahAn/mahatI; at-final
 Bavat	mfn		at	NIp		seed2 probe: BavatI
 ekavAra	m			none		seed2: ekavAraM flat; eka numeral is not a stem-row member
 anyatra	n			none		seed2 probe: flat lexicalised indeclinable (ariMdama rule)
+gfha	m			none		seed3: gfhe/gfhasya; missed in seed2 draft
+kevala	mfn		a	TAp		seed3: kevalaM
+praTama	mfn		a	TAp		seed3: praTamaM
+rAjya	mfn		a	TAp		seed3: rAjyaM/rAjyasya (n); NOTE rAjYaH is rAjan gen.sg (rajYaH!=rAjyaH), engine gap filed
+suKa	n			none		seed3: suKena
+prayatna	m			none		seed3: prayatnaM
+saMSaya	m			none		seed3: saMSayaH
+sEnika	m			none		seed3: sEnikAH
+sampatti	f		i	none		seed3: sampattiH; i-final fem
+prIti	f		i	none		seed3: prItyA; i-final fem
+pArSva	n			none		seed3: pArSve
+rUpyaka	n			none		seed3: rUpyakARi (R=Na); thousand-coin word
+yuva	mfn		a	TAp		seed3: member of yuva+rAjan
+rAjan	m		anj	none		seed3: member of yuva+rAjan; anj is the full rAjan class (an drops the n-forms AND chain membership)
+yuva+rAjan	m	tatpuruza		none		seed3: yuvarAjaH
+padmapAda	m			none		seed3: proper name
+vIraBadra	m			none		seed3: proper name
+lakzmaRa	m			none		seed3: proper name
+sugrIva	m			none		seed3: proper name
+rAma	m			none		seed3: proper name; also chain member
+sItA	f			none		seed3: member of sItA+rAma
+sItA+rAma	m	tatpuruza		none		seed3: sItArAmaH
+brAhmaRa	m			none		seed3: proper name
+ramaRa	m			none		seed3: proper name (3 files)
+rAjYI	f		I	none		seed3: rAjYI; i-final fem
+guru	mfn		u	TAp		seed3: guruH; guroH tests u-final paradigm
+Sata	n			none		seed3: SataM
+akasmAt	n			none		seed3 probe: flat lexicalised indeclinable (anyatra rule)
+patnI	f		I	none		seed3: patnI was never rowed (seed2 analysis only); i-final fem
+AvaSyakatA	f		A	none		seed4: AvaSyakatA (Devanagari-verified spelling)
+jala	n			none		seed4: jalaM
+mADava	m			none		seed4: proper name
+tAta	m			none		seed5: tAta address-noun
+BUsvAmin	mfn		in	none		seed5: BUsvAmI/BUsvAminaH; vAsin-pattern
+mUlya	n			none		seed5: mUlyaM
+nidrA	f		A	none		seed5: nidrAM; A-final fem
+puruza	m			none		seed5: puruzaH
+mAntrika	m			none		seed5: mAntrikaH
+Suka	m			none		seed5: SukaH parrot
+Bikzuka	m			none		seed5: BikzukaH
+rAvaRa	m			none		seed5: proper name
+kumAra	m			none		seed5: member of rAjan chains
+kumArI	f		I	none		seed5: member; I-final fem
+rAjan+kumAra	m	tatpuruza		none		seed5: rAjakumAraH
+rAjan+kumArI	f	tatpuruza		none		seed5: rAjakumArI; last member fem
+nAgasoma	m			none		seed5: proper name
+Sankaravarman	m		an	none		seed5: proper name; an-stem (N-forms may hit rAjan gap)
+lakzadatta	m			none		seed5: proper name, flat
+candrakAnta	m			none		seed5: proper name, flat
+dilIpa	m			none		seed5: proper name
+cEtanya	m			none		seed5: proper name
+samudra	m			none		seed5: samudre
+janman	n		an	none		seed5: janma; an-stem
+kArya	n			none		seed5: kArye
+hAni	f		i	none		seed5: hAniH; i-final fem
+Sakya	n			none		seed5: SakyaM possible-thing
+mitra	m			none		seed5: mitra friend
+gati	f		i	none		seed5: gatiH; i-final fem
+dUra	n			none		seed5: dUraM
+praBu	m		u	none		seed6: praBo vocative (top-40 gold residual)
+svakIya	mfn		a	TAp		seed6: svakIyaM
+rAjaka	m			none		seed6: rAjakAH; washerman (vs rAjan!)
+Danagupta	m				Villain in laghukathah 198405/007	pilot draft 2026-11-30
+mahASaya	m				Gentleman (title)	pilot draft 2026-11-30
+gupta	mfn				Hidden, protected (member of guptamahASaya)	pilot draft 2026-11-30
+nArAyaRakUwa	n				Village name	pilot draft 2026-11-30
+rAmaRa	m				Character name	pilot draft 2026-11-30
+BAmaha	m				Character name	pilot draft 2026-11-30
+gfha	n				House	pilot draft 2026-11-30
+danta	m				Tooth	pilot draft 2026-11-30
+aMSa	m				Share, portion	pilot draft 2026-11-30
+fRa	n				Debt	pilot draft 2026-11-30
+candamAmA	f		A	none	Magazine name	pilot draft 2026-11-30
+SiTila	mfn				Loose, slack	pilot draft 2026-11-30
+grAmIRa	m				Villager	pilot draft 2026-11-30
+sakASa	n				Presence (tas derives sakASataH)	pilot draft 2026-11-30
+mUrKa	m				Fool	pilot draft 2026-11-30
+mUQa	m				Fool	pilot draft 2026-11-30
+rahasya	n				Secret	pilot draft 2026-11-30
+dAna	n				Gift	pilot draft 2026-11-30
+aDika	mfn				Extra, additional	pilot draft 2026-11-30
+saNgraha	m				Collection	pilot draft 2026-11-30
+kAla	m				Time	pilot draft 2026-11-30
+prahAra	m				Blow, stroke	pilot draft 2026-11-30
+vedanA	f		A	none	Pain	pilot draft 2026-11-30
+upakArin	m		in	none	Helper	pilot draft 2026-11-30
+paropakArin	m		in	none	Helpful (person)	pilot draft 2026-11-30
+sAmAnya	mfn				Common	pilot draft 2026-11-30
+kIrti	f		i	none	Fame	pilot draft 2026-11-30; NEEDS-REVIEW paradigm
+tfpti	f		i	none	Satisfaction	pilot draft 2026-11-30; NEEDS-REVIEW paradigm
+vfzwi	f		i	none	Rain (vfzwyA instr)	pilot draft 2026-11-30; NEEDS-REVIEW paradigm
+lajjA	f		A	none	Shame (lajjA spelling)	pilot draft 2026-11-30
+saMskfta	mfn			none	Sanskrit (language/adjective)	pilot draft 2026-11-30
+pitf	m		pitf	none	Father (heteroclite caller row)	pilot draft 2026-11-30
+malla	m			none	Wrestler	pilot draft 2026-11-30
+vidyA	f		A	none	Knowledge	pilot draft 2026-11-30
+catvara	n			none	Courtyard	pilot draft 2026-11-30
+vfzaBa	m			none	Bull	pilot draft 2026-11-30
+pAritoza	m			none	Reward	pilot draft 2026-11-30
+pravftti	f		i	none	Activity	pilot draft 2026-11-30; NEEDS-REVIEW paradigm
+praSaMsitavat	m		at	none	Praised (having praised; leKitavat pattern)	pilot draft 2026-11-30
+mAtra	n			none	Measure, merely (instr mAtreRa)	pilot draft 2026-11-30
+nipuRa	mfn			none	Skilled	pilot draft 2026-11-30
+puRya	mfn		a	TAp	holy, pure; n. merit, good deed; cf. MW/apte	198405/007 puRyakAryArTaM; koSa MW/apte confirmed
+kArya	n		a	none	work, deed; to be done (kf+Ryat)	repeat of master row for same-file chain membership (puRya+kArya+arTa)
+arTa	m		a	none	aim, purpose, sake; wealth	repeat of master row for same-file chain membership
+nirmARa	n		a	none	building, construction, making (nis+mA+ana); MW/cae n.	198405/007 kuwIranirmARArTaM; koSa MW/cae confirmed
+kuwIra	m		a	none	hut, cottage; MW m.n.	repeat of pilot-draft row for same-file chain membership; koSa MW confirmed hut
+SravaRa	n		a	none	hearing (Sru+ana); n. (m. ear); MW/cae	198405/007 SravaRasamanantaram; koSa confirmed
+samanantara	mfn		a	TAp	immediately following, adjoining (sam+anantara); -am adv. thereupon; MW	198405/007 SravaRasamanantaram; koSa MW confirmed
+budDi	f		i	none	intellect, judgment (bud+ti)	198405/007 kartavyabudDyA; koSa apte confirmed f.
+kartavya	mfn		a	TAp	to be done, fit to be done (kf+tavya); n. duty; MW/cae	198405/007 kartavyabudDyA; koSa confirmed
+paYcaza	mfn		a	TAp	five or six (paYcan+zaW lexicalised); pl. only; MW/pw	198405/007 paYcazEH instr.pl; koSa MW/pw confirmed
+puRya+kArya+arTa	m	tatpuruza	a	none	for the sake of a holy cause (eDat-puRyakAryArTaM)	198405/007 chain; members in-file
+kuwIra+nirmARa+arTa	m	tatpuruza	a	none	for the sake of hut-construction	198405/007 chain; members in-file
+SravaRa+samanantara	n	tatpuruza	a	none	immediately after hearing (adv. acc.sg.n)	198405/007 chain; members in-file
+kartavya+budDi	f	tatpuruza	i	none	with a sense of duty (instr.sg. kartavyabudDyA)	198405/007 chain; members in-file
