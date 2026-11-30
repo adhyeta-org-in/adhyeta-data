@@ -56,50 +56,21 @@
 
 ततः चन्द्रमती उच्चैः आक्रन्दिता। चन्द्रमती - “हे चाण्डाल। अस्य नगरस्य समीपे गङ्गा-तटे मम पुत्रः मृतः शेते। अहम् तस्य शरीरम् आनयानि, तत् च दहानि। माम् एतावन्तम् कालम् अनुमन्यस्व। ततः परम् अहम् आगत्य त्वया खण्डशः छिन्ना भवितुम् अत्र उपवेक्ष्यामि।” हरिश्चन्द्रेण तत् अङ्गीकृतम्। मार्गे सर्वत्र रुदत्या चन्द्रमत्या गङ्गा-तटम् गतया स्वपुत्रस्य मृतम् शरीरम् श्मशानम् आनीतम्। तस्याः दयनीयाम् अवस्थाम् दृष्ट्वा मृतशरीरस्य समीपम् गतेन हरिश्चन्द्रेण आच्छादनवस्त्रम् अपसार्य शवः दृष्टः। विषेण शिशोः शरीरस्य नीलत्वात् कुरूपत्वात् हरिश्चन्द्रस्य चन्द्रमत्याः च एतादृशात् पूर्ण-परिवर्तनात् च ताभ्याम् परस्परम् न अभिज्ञातम्। किन्तु तस्याः विलापात् वचनात् च सा स्त्री स्वपत्नी चन्द्रमती इति तेन ज्ञातम्। सः अपि उच्चैः रुदितः। चन्द्रमत्या स्वपतिः अभिज्ञातः। तथापि, यदि नियतम् शुल्कम् अगृहीत्वा बालकस्य दाहः क्रियेत, तर्हि सा स्वामिनः वञ्चना स्यात् इति हरिश्चन्द्रेण उक्तम्। अन्ते ताभ्याम् उभाभ्याम् रात्रिसमाप्तेः पूर्वम् आत्महत्या निश्चिता।
 
-<div n="NI"/>Without loss of time Hariścandra gathered half-burned
-fire-wood, and built a pile big enough to burn the
-child's body and for them to jump into it. He laid the
-child on it and set fire to it. Hariścandra and Candra-
-matī stood with closed eyes ready to jump into the
-burning fire. Then Brahmā appeared there and pre-
-vented them from jumping into the fire. Indra and the
-Devas showered Amṛta (Ambrosia). The child came to
-life and got out of the fire. The King and the queen re-
-gained their shining bodies and royal garments and
-ornaments. The outcaste who was the master of Hariś-
-candra was really, Dharmadeva. All the Devas blessed
-Hariścandra and Viśvāmitra returned the kingdom to
-the truthful Hariścandra. Their subjects were overjoyed
-at the return of their King and queen. After that Rohita
-was anointed as the King of Ayodhyā and the Devas
-went with Hariścandra to heaven. (Devī Bhāgavata,
-Skandha 7).
+कालक्षेपम् विना हरिश्चन्द्रेण अर्धदग्धानि काष्ठानि सङ्गृह्य बालक-शरीर-दहनाय तयोः कूर्दनाय चापि पर्याप्ता विशाला चिता निर्मिता। हरिश्चन्द्रेण तस्याम् चितायाम् बालकः शायितः, तस्याम् च अग्निः दत्तः। हरिश्चन्द्रः चन्द्रमती च निमीलितनेत्रौ प्रज्वलिते अग्नौ कूर्दितुम् उद्यतौ स्थितौ। ततः तत्र प्रादुर्भूतेन ब्रह्मणा तौ अग्नौ कूर्दनात् निवारितौ। इन्द्रेण देवैः च अमृतम् वृष्टम्। बालकः पुनर्जीवितः, अग्नेः बहिः निर्गतः। राज्ञा राज्ञ्या च स्वकीये दीप्ते शरीरे राजकीयानि वस्त्राणि आभूषणानि च पुनः प्राप्तानि। हरिश्चन्द्रस्य स्वामी सः चाण्डालः वस्तुतः धर्मदेवः एव अभूत्। सर्वैः देवैः हरिश्चन्द्राय आशिषः दत्ताः, विश्वामित्रेण च सत्यवादिने हरिश्चन्द्राय राज्यम् प्रत्यर्पितम्। स्वराजस्य राज्ञ्याः च प्रत्यागमनेन तयोः प्रजाः अतीव प्रहृष्टाः। ततः परम् रोहितः अयोध्यायाः राजपदे अभिषिक्तः, देवाः च हरिश्चन्द्रेण सह स्वर्गम् गताः। (देवीभागवतम्, सप्तमः स्कन्धः)।
 
-<div n="NI"/>6) {%Viśvāmitra and the brothers Rāma and Lakṣmaṇa.%} See
-under Rāma, Paras 5, 6, 7 and 8.
-<div n="NI"/>7) {%Weapon Training.%} Viśvāmitra had proficiency in wield-
-ing all types of weapons. He taught Rāma and Lakṣmaṇa
-all that he knew about weapons. See under Astra.
-<div n="NI"/>8) {%Cursing Rambhā.%} Once Viśvāmitra was doing very
-severe penance. Indra feared him. So wishing to hinder
-the penance of Viśvāmitra somehow Indra called
-Rambhā to him and said to her. “Rambhā, you dress
-well and dance before Viśvāmitra. Somehow his pen-
-ance must be hindered. I shall take the form of a
-cuckoo, and help you by singing.”
-<div n="NI"/>Indra and Rambhā reached the forest of penance. The
-cuckoo began to sing and there was the atmosphere of
-spring season. Rambhā danced before Viśvāmitra. The
-concentration of the hermit was broken. The hermit got
-angry and cursed Rambhā and changed her into a rock.
-She entreated for redemption from the curse. The her-
-mit told her that after ten thousand years a Brahmin
-named Bhūritejas would touch the rock, by which touch
-she would get her original form. (Vālmīki Rāmāyaṇa,
-Bālakāṇḍa, Sarga 64).
+विश्वामित्रः भ्रातरौ रामलक्ष्मणौ च। ‘राम’ इति पदस्य अन्तर्गताः पञ्चमः, षष्ठः, सप्तमः, अष्टमः च परिच्छेदाः दृश्यन्ताम्।
+
+7) अस्त्रशिक्षणम्। विश्वामित्रस्य सर्वविधास्त्रप्रयोगे नैपुण्यम् अभूत्। तेन अस्त्रविषये स्वज्ञातम् सर्वम् रामलक्ष्मणाभ्याम् उपदिष्टम्। ‘अस्त्र’ इति पदस्य अन्तर्गतम् दृश्यताम्।
+
+8) रम्भाशापः। एकदा विश्वामित्रेण अतीव घोरम् तपः आचरितम्। इन्द्रः तस्मात् भीतः। अतः येन केनापि प्रकारेण विश्वामित्रस्य तपः भङ्क्तुम् इच्छता इन्द्रेण रम्भा स्वसमीपम् आहूय उक्ता। इन्द्रः - “रम्भे, त्वम् सम्यक् अलङ्कृता भूत्वा विश्वामित्रस्य पुरतः नृत्य। येन केनापि प्रकारेण तस्य तपः भञ्जनीयम्। अहम् कोकिलस्य रूपम् धृत्वा गीतेन तव साहाय्यम् करिष्यामि।”
+
+इन्द्रः रम्भा च तपोवनम् उपगतौ। कोकिलेन गानम् आरब्धम्। तत्र तु वसन्तर्तोः वातावरणम् अभूत्। रम्भया विश्वामित्रस्य पुरतः नृत्यम् कृतम्। मुनेः एकाग्रता भग्ना। क्रुद्धेन मुनिना रम्भा शापेन शिलीकृता। तया शापमोचनम् प्रार्थितम्। दशसहस्रवर्षानन्तरम् भूरितेजाः नाम ब्राह्मणः एताम् शिलाम् स्प्रक्ष्यति। तेन स्पर्शेन त्वम् स्वकीयम् मूलरूपम् प्राप्स्यसि इति मुनिना सा उक्ता। (वाल्मीकिरामायणम्, बालकाण्डः, चतुःषष्टितमः सर्गः)।
+
 <div n="NI"/>9) {%Viśvāmitra and Triśaṅku.%} See under Triśaṅku.
+
 <div n="NI"/>10) {%Viśvāmitra and Menakā.%} See under Śakuntalā and
 Kadalīgarbhā.
+
 <div n="NI"/>11) {%Cursing Vidyutprabhā.%} Once Viśvāmitra did penance
 to obtain the position of Kubera, who employed the
 celestial maid Vidyutprabhā to obstruct the penance of
