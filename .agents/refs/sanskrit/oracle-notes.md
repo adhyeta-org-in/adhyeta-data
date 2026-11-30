@@ -39,3 +39,15 @@ neuter `anyat`, finite `jAnAmi`.
   is `aIkzata`.
 - `muYcasva` parsing as a verb comes from a different root (`muYc`
   1 ātm), so it is not evidence that `muc` works.
+
+## Row-shape lessons (verified)
+
+- Ambiguous-paradigm errors are instructions: `one_of` names the
+  candidates; `rAjan` wants `anj` (full class incl. ñ-forms and chain
+  membership), not `an` (drops both). I-final feminines split by shape:
+  `rAtri`/`BUmi`-type short stems take `i`, `rAjYI`/`patnI`-type
+  (conjunct + long I) take `I` — the validator decides, not the author.
+- Chain members resolve within one `--stems` file (or to built-ins),
+  never across files: a draft chain with master-side members fails
+  `unresolved_member`. Repeat member rows in the draft, or keep chains
+  in master.

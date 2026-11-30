@@ -69,6 +69,7 @@ def main(argv=None):
     ap.add_argument("--out", default=None, help="write report here")
     ap.add_argument("--json", action="store_true", help="raw records")
     ap.add_argument("--amd", action="store_true", help="strip {...} AMD blocks (deblock)")
+    ap.add_argument("--skip-headings", action="store_true", help="drop # heading lines (titles leak into triage as one-per-file noise)")
     ap.add_argument("--bfd", default=None, help="reuse this BFD, skip build")
     args = ap.parse_args(argv)
 
@@ -89,7 +90,10 @@ def main(argv=None):
         run(["kosha", "translit", "--file", str(in_path)]).stdout,
         encoding="utf-8")
 
-    toks = tokenize(slp1_path.read_text(encoding="utf-8"))
+    slp1_text = slp1_path.read_text(encoding="utf-8")
+    if args.skip_headings:
+        slp1_text = "\n".join(l for l in slp1_text.splitlines() if not l.lstrip().startswith("#"))
+    toks = tokenize(slp1_text)
     # No `next` field: print keeps pausal shapes (rAkzasaH before any
     # sound) where connected prose would sandhi them (rAkzaso y-). Sending
     # `next` demands the sandhi'd shape and turns correct print UNKNOWN.
