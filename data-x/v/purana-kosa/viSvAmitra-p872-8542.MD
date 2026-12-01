@@ -70,20 +70,7 @@
 
 10) विश्वामित्रः मेनका च। शकुन्तला-कदलीगर्भा-लेखने दृश्येताम्।
 
-
-<div n="NI"/>11) {%Cursing Vidyutprabhā.%} Once Viśvāmitra did penance
-to obtain the position of Kubera, who employed the
-celestial maid Vidyutprabhā to obstruct the penance of
-Viśvāmitra. She came to the forest in which Viśvāmitra
-was doing penance and tried to entice the hermit by
-her beauty. But when she saw that her beauty did not
-attract the hermit, she assumed a fearful form. Seeing
-[Page876-a+ 63]
-this form, the hermit cursed her. “You shall retain this
-fearful form and live like a giantess.” She requested for
-redemption. The hermit said that when Śrīdatta, the
-son of Kālanemi, touched her hair she would be re-
-deemed from the curse.
+11) विद्युत्प्रभाशापः। एकदा कुबेरपदम् प्राप्तुम् विश्वामित्रेण तपः तप्तम्, तस्य च तपः भङ्क्तुम् कुबेरेण विद्युत्प्रभा नाम अप्सराः नियुक्ता। यस्मिन् वने विश्वामित्रेण तपः तप्तम्, तत् वनम् आगत्य तया स्वसौन्दर्येण मुनिम् मोहयितुम् प्रयत्नः कृतः। किन्तु यदा तया दृष्टम् यत् स्वसौन्दर्येण मुनिः न आकृष्टः, तदा तया भयानकम् रूपम् धृतम्। एतत् रूपम् दृष्ट्वा मुनिना सा शप्ता। मुनिः - “त्वम् एतत् भयानकम् रूपम् धारयिष्यसि, राक्षसी इव च जीविष्यसि।” तया मोचनम् प्रार्थितम्। यदा कालनेमेः पुत्रः श्रीदत्तः तस्याः केशान् स्प्रक्ष्यति, तदा सा शापात् मुक्ता भविष्यति इति मुनिना उक्तम्।
 
 <div n="NI"/>After many years Kālanemi was born in the country of
 Mālava as the son of a brahmin named Yajñasena. A
@@ -92,6 +79,7 @@ son named Śrīdatta was born to this Kālanemi. Once
 caught hold of her by the hair. Instantly she got her
 original form. (Kathāsaritsāgara, Kathāmukhalambaka,
 Taraṅga 2).
+
 <div n="NI"/>12) {%Stealing the flesh of a dog.%} Once, at the end of
 Tretā Yuga and the beginning of Dvāpara Yuga,
 there was no rain for twelve years. Famine prevailed
