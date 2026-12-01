@@ -66,10 +66,10 @@
 
 इन्द्रः रम्भा च तपोवनम् उपगतौ। कोकिलेन गानम् आरब्धम्। तत्र तु वसन्तर्तोः वातावरणम् अभूत्। रम्भया विश्वामित्रस्य पुरतः नृत्यम् कृतम्। मुनेः एकाग्रता भग्ना। क्रुद्धेन मुनिना रम्भा शापेन शिलीकृता। तया शापमोचनम् प्रार्थितम्। दशसहस्रवर्षानन्तरम् भूरितेजाः नाम ब्राह्मणः एताम् शिलाम् स्प्रक्ष्यति। तेन स्पर्शेन त्वम् स्वकीयम् मूलरूपम् प्राप्स्यसि इति मुनिना सा उक्ता। (वाल्मीकिरामायणम्, बालकाण्डः, चतुःषष्टितमः सर्गः)।
 
-<div n="NI"/>9) {%Viśvāmitra and Triśaṅku.%} See under Triśaṅku.
+9) विश्वामित्रः त्रिशङ्कुः च। त्रिशङ्कु-लेखनम् दृश्यताम्।
 
-<div n="NI"/>10) {%Viśvāmitra and Menakā.%} See under Śakuntalā and
-Kadalīgarbhā.
+10) विश्वामित्रः मेनका च। शकुन्तला-कदलीगर्भा-लेखने दृश्येताम्।
+
 
 <div n="NI"/>11) {%Cursing Vidyutprabhā.%} Once Viśvāmitra did penance
 to obtain the position of Kubera, who employed the
@@ -84,6 +84,7 @@ fearful form and live like a giantess.” She requested for
 redemption. The hermit said that when Śrīdatta, the
 son of Kālanemi, touched her hair she would be re-
 deemed from the curse.
+
 <div n="NI"/>After many years Kālanemi was born in the country of
 Mālava as the son of a brahmin named Yajñasena. A
 son named Śrīdatta was born to this Kālanemi. Once
