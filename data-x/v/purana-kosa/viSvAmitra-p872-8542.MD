@@ -72,13 +72,7 @@
 
 11) विद्युत्प्रभाशापः। एकदा कुबेरपदम् प्राप्तुम् विश्वामित्रेण तपः तप्तम्, तस्य च तपः भङ्क्तुम् कुबेरेण विद्युत्प्रभा नाम अप्सराः नियुक्ता। यस्मिन् वने विश्वामित्रेण तपः तप्तम्, तत् वनम् आगत्य तया स्वसौन्दर्येण मुनिम् मोहयितुम् प्रयत्नः कृतः। किन्तु यदा तया दृष्टम् यत् स्वसौन्दर्येण मुनिः न आकृष्टः, तदा तया भयानकम् रूपम् धृतम्। एतत् रूपम् दृष्ट्वा मुनिना सा शप्ता। मुनिः - “त्वम् एतत् भयानकम् रूपम् धारयिष्यसि, राक्षसी इव च जीविष्यसि।” तया मोचनम् प्रार्थितम्। यदा कालनेमेः पुत्रः श्रीदत्तः तस्याः केशान् स्प्रक्ष्यति, तदा सा शापात् मुक्ता भविष्यति इति मुनिना उक्तम्।
 
-<div n="NI"/>After many years Kālanemi was born in the country of
-Mālava as the son of a brahmin named Yajñasena. A
-son named Śrīdatta was born to this Kālanemi. Once
-Śrīdatta happened to see this giantess in a forest and
-caught hold of her by the hair. Instantly she got her
-original form. (Kathāsaritsāgara, Kathāmukhalambaka,
-Taraṅga 2).
+बहुवर्षानन्तरम् मालवदेशे यज्ञसेन-नाम्नः ब्राह्मणस्य पुत्रत्वेन कालनेमिः जातः। अस्य कालनेमेः श्रीदत्तः नाम पुत्रः जातः। एकदा वने दैवात् एताम् राक्षसीम् दृष्टवता श्रीदत्तेन सा केशेषु गृहीता। तत्क्षणम् तया स्वकीयम् मूलरूपम् प्राप्तम्। (कथासरित्सागरस्य कथामुखलम्बकस्य द्वितीयस्य तरङ्गस्य अनुसारेण)।
 
 <div n="NI"/>12) {%Stealing the flesh of a dog.%} Once, at the end of
 Tretā Yuga and the beginning of Dvāpara Yuga,
@@ -91,6 +85,7 @@ hut of a low-caste (Paraya) and begged for food. But
 none of them even talked to him. He again requested
 for something to eat. Nobody cared for him. The her-
 mit fell on the veranda due to weakness.
+
 <div n="NI"/>Viśvāmitra saw in the hut some decayed flesh and intes-
 tine of a dog placed in a corner of the kitchen. He de-
 cided to steal some of it to appease his hunger. The
@@ -101,10 +96,12 @@ intestine of the dog was kept. The owner of the house
 asked, “Who is that?” Viśvāmitra replied that he had
 stolen because of his hunger. The eyes of the caṇḍāla
 were filled with tears because of pity. He said:
+
 <Poem>“Dog is lower than jackal,
 That is what men say,
 Of all the parts of its body,
 the lowest is its posterior.”</Poem>
+
 <div n="NI"/>Though he said so, he felt glad since he had given
 Viśvāmitra food. (M.B. Śānti Parva, Chapter 141).
 <div n="NI"/>13). {%Cursing the river Sarasvatī.%} See under Vasiṣṭha,
