@@ -2,38 +2,10 @@
 
 जन्म। एतयोः नम्बूदिरिदम्पत्योः दीर्घकालम् अपत्यं न जातम्। अतः तौ तृश्शिवपेरूरं वा त्रिचूरं वा नाम नगरं तत्र स्थिते प्रसिद्धे शिवमन्दिरे शिवं पूजयितुं गतौ। तस्मिन् मन्दिरे स्थितः विग्रहः वृषाचलेश्वरः वा वटक्कुन्नाथः वा इति ख्यायते। अचिरात् भगवता शिवेन तौ पुत्रप्रदानेन अनुगृहीतौ। अद्यापि अयं विश्वासः वर्तते यत् शिवगुरोः आर्याम्बायाः च प्रार्थनया प्रसन्नः स्वयं शिवः तयोः पुत्रः जातः। शिशुः असाधारणीः बुद्धिशक्तीः प्रदर्शयितुं प्रवृत्तः। पञ्चमे वर्षे बालः शङ्करः उपनीतः। यावत् सः अष्टवर्षः अभूत् तावत् तेन वेदशास्त्रपुराणेतिहासादिषु गभीरं पाण्डित्यम् अर्जितम्। तावता कालेन तस्य पिता दिवङ्गतः बालस्य च पालनपोषणकर्तव्यं मातरि आपतितम्।
 
-<div n="NI"/>3) {%Crocodile-attack.%} The boy showed no taste for or
-interest in childish plays, but evinced a tendency to-
-wards a life of renunciation. This attitude of the son
-pained the mother much and she wanted her son to get
-married. But, the boy did not like the idea. As fate
-would have it, an incident which proved to be a turning
-point in the boy's life occurred soon. One day the
-mother and her son were bathing in the Periyār,
-when a crocodile caught hold of the boy. He cried
-aloud, and the mother got greatly alarmed. There was a
-custom for one to take to sannyāsa, irrespective of circum-
-stances, when danger or death threatened one, and that
-is called āpatsannyāsa. Śaṅkara prayed to his mother
-for permission to take to sannyāsa at that moment when
-his end was near, and willy-nilly the mother granted per-
-mission. All at once the crocodile, which had so unex-
-[Page685-b+ 63]
-pectedly attacked him, disappeared equally unexpectedly.
-The boy came out of the river absolutely unhurt. The
-decision to take to sannyāsa was taken once for all.
-Śaṅkara assured his mother, before he started on a tour
-of the country, that he would be present at her bedside
-during her last days and also that he would duly perform
-her obsequies.
-<div n="NI"/>4) {%In the presence of the preceptor.%} Śaṅkara, who then
-was not even seven years old, started for the north in
-quest of a preceptor, and on the banks of the Narmadā
-he saw Govinda-bhagavatpāda, the disciple of Śrī
-Gauḍapāda. The Bhagavatpāda was sitting in a cave
-surrounded by many wise people. Śaṅkara approached
-and requested him to admit him as a disciple and grant
-him sannyāsa. Śaṅkara's prayer was granted.
+3) नक्राक्रमणम्। बालकेन बालक्रीडासु रुचिः वा आसक्तिः वा न दर्शिता। परन्तु तेन सन्न्यासजीवनम् प्रति प्रवृत्तिः प्रकटिता। पुत्रस्य अनया प्रवृत्त्या माता भृशम् पीडिता। तया च स्वपुत्रस्य विवाहः इष्टः। परन्तु बालकेन सः विचारः न अनुमोदितः। दैवयोगात् शीघ्रम् एव बालकस्य जीवने एका परिवर्तनबिन्दुरूपिणी घटना घटिता। एकस्मिन् दिने मातरि स्वपुत्रे च पेरियारनद्याम् स्नातोः एकेन नक्रेण बालकः गृहीतः। सः उच्चैः रुदितः, माता च भृशम् भीता। कस्मिंश्चित् सङ्कटेन वा मृत्युना वा बाधिते परिस्थितिम् अनपेक्ष्य सन्न्यासग्रहणस्य एका प्रथा अभूत्, सा च आपत्सन्न्यासः इति कथ्यते। तस्मिन् क्षणे आसन्ने अन्ते शङ्करेण सन्न्यासग्रहणाय स्वमातुः अनुमतिः प्रार्थिता, अनिच्छन्त्या अपि मात्रा च दत्ता। तत्क्षणम् एव अकस्मात् आक्रान्तवान् नक्रः तथैव अकस्मात् तिरोहितः। बालकः सर्वथा अक्षतः नद्याः निर्गतः। सन्न्यासग्रहणस्य निश्चयः सर्वकालीनः जातः। देशपर्यटनाय प्रस्थानात् पूर्वम् शङ्करेण स्वमाता आश्वासिता यत् सः तस्याः अन्तिमदिनेषु शय्यापार्श्वे उपस्थितः भविष्यति, तस्याः अन्त्येष्टिकर्म च यथाविधि करिष्यति इति।
+
+4) गुरुसान्निध्यम्। सप्तवर्षप्रायः शङ्करः गुरोः अन्वेषणाय उत्तरदिशम् प्रति प्रस्थितः। नर्मदातटे च तेन शङ्करेण श्रीगौडपाद-शिष्यः गोविन्दभगवत्पादः दृष्टः। भगवत्पादः बहुभिः विद्वद्भिः परिवृतः गुहायाम् उपविष्टः। तम् उपसृत्य शङ्करेण सः शिष्यत्वेन स्वीकाराय सन्न्यासदानाय च प्रार्थितः। शङ्करस्य प्रार्थना स्वीकृता।
+  
 <div n="NI"/>5) {%Controlled flood.%} A wonderful thing happened while
 Śaṅkara was living at the āśrama. The Narmadā was
 in spate and the huts on its banks were about to be
@@ -46,6 +18,7 @@ and their huts were saved. Afterwards his Guru asked
 Śaṅkara to go to and live in Kāśī and write Bhāṣyas
 (commentaries) on the Prasthānatrayam, i.e. the Brahma-
 sūtras, the Upaniṣads and the Gītā.
+  
 <div n="NI"/>6) {%Padmapāda.%} Accordingly Śaṅkara went to Kāśī. It
 was there that he took as his first disciple Viṣṇuśarman,
 a young man from the Cola region of the country.
