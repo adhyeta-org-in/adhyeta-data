@@ -78,80 +78,12 @@
 
 विश्वामित्रेण कुटीरे पाकशालायाः कोणे निहिते शुनः किञ्चित् पूतिमांसम् अन्त्रम् च दृष्टे। तेन स्वक्षुधम् शमयितुम् ताभ्याम् किञ्चित् चोरणम् निश्चितम्। रात्रौ प्रवृद्धायाम् चाण्डालाः सुप्ताः। परम् गृहस्वामी निद्राम् नाटयन् शयितः। शनैः पाकशालाम् प्रविश्य विश्वामित्रेण तत् श्वान्त्रगर्भम् पात्रम् उद्घाटितम्। गृहस्वामिना पृष्टम्, 'कः एषः?' इति। विश्वामित्रेण प्रत्युक्तम्, 'क्षुधया मया चोरितम्' इति। करुणया चाण्डालस्य नेत्रे अश्रुभिः पूर्णे। तेन उक्तम् चाण्डालेन - 'शृगालात् श्वा नीचतरः इति जनाः वदन्ति। तस्य शरीरस्य सर्वेषु अङ्गेषु जघनम् नीचतमम्।'
 
-<div n="NI"/>Though he said so, he felt glad since he had given
-Viśvāmitra food. (M.B. Śānti Parva, Chapter 141).
-<div n="NI"/>13). {%Cursing the river Sarasvatī.%} See under Vasiṣṭha,
-para 2, sub-para 5.
-<div n="NI"/>14) {%Sons.%} Viśvāmitra had many sons. Their names are
-given in Chapter 4, Anuśāsana Parva.
-<div n="NI"/>15). {%Viśvāmitra and Ṛgveda.%} Ṛgveda, Maṇdala 5, was
-composed by the Viśvāmitra-family. Variations are
-observed in the two versions of statements about Viśvā-
-mitra, occurring in Ṛgveda and the Purāṇas. The con-
-frontations between Vasiṣṭha and Viśvāmitra occur in
-Ṛgveda also. The last four sections of Sūkta 15 of
-Ṛgveda, Maṇḍala 3, Anuvāka 4, are meant to scold
-Vasiṣṭha. Here Viśvāmitra curses Vasiṣṭha's family in
-various ways. In the ‘Annotations of Sāyaṇa’, mention
-is made that the disciples of Vasiṣṭha freed Viśvāmitra
-from the vow of silence, and that instantly these mantras
-(chants) dawned in his mind. Though the enmity bet-
-ween Vasiṣṭha and Viśvāmitra is seen in Ṛgveda, such
-elaborate stories as seen in the Purāṇas do not occur in
-Ṛgveda. But Viśvāmitra procured a prominent place in
-Ṛgveda because this hermit rescued Sudāsa from danger
-and forded him across rivers, and took Śunaśśepha as
-his son. Of these two incidents the first is not given
-much importance in the Purāṇas. Though the second
-one occurs in the Purāṇas, the version is different from
-[Page876-b+ 64]
-that of Ṛgveda. From this it is presumed that the stories
-taken from Ṛgveda underwent a thorough change before
-they appeared in the Purāṇas.
-<div n="NI"/>16) {%Other details.%}
-<div n="NI"/>(i) The famous hermit Gālava was the son and disciple
-of Viśvāmitra. (For further details see under Gālava).
-<div n="NI"/>(ii) It was Viśvāmitra who lighted the torch for
-Kalmāṣapāda in his quarrel with Vasiṣṭha. (See under
-Kalmāṣapāda).
-<div n="NI"/>(iii) Viśvāmitra earned Brahminhood by tapas
-(penance). (M.B. Śalya Parva, Chapter 40, Stanza 12).
-<div n="NI"/>(iv) Mention is made in Mahābhārata, Ādi Parva,
-Chapter 122, Stanza 51, that Viśvāmitra was present
-at the birth festival of Arjuna.
-<div n="NI"/>(v) Kalmāṣapāda killed all the sons of Vasiṣṭha because
-of the persuasion of Viśvāmitra. (M.B. Ādi Parva,
-Chapter 175, Stanza 41).
-<div n="NI"/>(vi) It was at a place on the bank of the river Kauśikī
-that Viśvāmitra got Brahminhood. (M.B. Vana Parva,
-Chapter 87, Stanza 13).
-<div n="NI"/>(vii) Viśvāmitra and his sons once performed a sacrifice
-at the forest Utpala. (M.B. Vana Parva, Chapter 87,
-Stanza 15).
-<div n="NI"/>(viii) Viśvāmitra once drank soma (a liquor) with
-Indra at a place called Kanyākubja. After that it was
-proclaimed that Viśvāmitra was no longer a Kṣatriya
-but a Brahmin. (M.B. Vana Parva, Chapter 87, Stanza
-17).
-<div n="NI"/>(ix) Once Dharmadeva came in the guise of Vasiṣṭha
-and tested Viśvāmitra, who remained there with food on
-his head for hundred years. (See under Gālava, para 3)
-<div n="NI"/>(x) During the time of the Bhārata-battle Viśvāmitra
-entered the battle-field and compelled Droṇa to stop
-the battle forthwith. (M.B. Droṇa Parva, Chapter 190,
-Stanza 35).
-<div n="NI"/>(xi) Viśvāmitra was considered the most prominent
-of the hermits of the Northern countries. (M.B. Śānti
-Parva, Chapter 208, Stanza 33).
-<div n="NI"/>(xii) Viśvāmitra was one of the hermits who visited
-Bhīṣma on his bed of arrows. (M.B. Anuśāsana Parva,
-Chapter 26, Stanza 5).
-<div n="NI"/>(xiii) Once Viśvāmitra talked about the dangers of
-bribery to Vṛṣādarbhi. (M.B. Anuśāsana Parva, Chapter
-93, Stanza 43).
-<div n="NI"/>(xiv) Once Viśvāmitra explained the secrets of duty.
-(M.B. Anuśāsana Parva, Chapter 126, Stanza 35).
-<div n="NI"/>(xv) Viśvāmitra was one of the hermits who cursed
-Sāmba to give birth to an iron pestle, when the end of
-the Vṛṣṇi dynasty drew near. (M.B. Mausala Parva,
-Chapter 1, Stanza 15).
+तेन एवम् उक्ते सत्यपि सः प्रहृषितः, यतः तेन विश्वामित्राय भोजनम् दत्तम्। (महाभारतस्य शान्तिपर्वणः एकचत्वारिंशदधिकशततमे अध्याये)
+
+13) सरस्वतीनद्याः शापः। वसिष्ठ-शीर्षकस्य अधः द्वितीये अनुच्छेदे, पञ्चमे उपानुच्छेदे दृश्यताम्।
+
+14) पुत्राः। विश्वामित्रस्य बहवः पुत्राः जाताः। तेषाम् नामानि अनुशासनपर्वणः चतुर्थे अध्याये दीयन्ते।
+
+15) विश्वामित्रः ऋग्वेदः च। ऋग्वेदस्य पञ्चमम् मण्डलम् विश्वामित्रकुलेन रचितम्। ऋग्वेदे पुराणेषु च विद्यमानयोः विश्वामित्रविषयकाणाम् कथनानाम् द्वयोः प्रकारयोः भेदाः दृश्यन्ते। वसिष्ठविश्वामित्रयोः सङ्घर्षाणाम् कथनम् ऋग्वेदे अपि विद्यते। ऋग्वेदस्य तृतीयमण्डलस्य चतुर्थे अनुवाके विद्यमानस्य पञ्चदशस्य सूक्तस्य अन्तिमाः चत्वारः विभागाः वसिष्ठम् निन्दितुम् उद्दिष्टाः। अत्र विश्वामित्रः विविधैः प्रकारैः वसिष्ठस्य कुलम् शपति। 'सायणभाष्ये' उल्लेखः विद्यते यत् वसिष्ठशिष्यैः विश्वामित्रः मौनव्रतात् मुक्तः, तत्क्षणम् च एते मन्त्राः तस्य मनसि स्फुरिताः। यद्यपि वसिष्ठविश्वामित्रयोः वैरम् ऋग्वेदे उल्लिखितम्, तथापि पुराणेषु दृश्यमानाः तादृश्यः विस्तृताः कथाः ऋग्वेदे न उल्लिखिताः। किन्तु विश्वामित्रेण ऋग्वेदे प्रमुखम् स्थानम् प्राप्तम्, यतः अनेन मुनिना सुदासः सङ्कटात् रक्षितः, नदीः तारितः, शुनःशेपः स्वपुत्रत्वेन स्वीकृतः च। अनयोः द्वयोः वृत्तान्तयोः प्रथमाय पुराणेषु अधिकम् महत्त्वम् न दीयते। यद्यपि द्वितीयः पुराणेषु विद्यते, तथापि सः प्रकारः ऋग्वेदस्य प्रकारात् भिन्नः। अस्मात् अनुमीयते यत् ऋग्वेदात् गृहीताः कथाः पुराणेषु आविर्भावात् पूर्वम् सर्वथा परिवृत्ताः।
+
+16) अन्यानि विवरणानि। i) प्रसिद्धः मुनिः गालवः विश्वामित्रस्य पुत्रः शिष्यः च। (अधिकविवरणार्थम् 'गालव'-नामकः लेखः अवलोक्यताम्।) ii) विश्वामित्रेण एव वसिष्ठेन सह कलहे कल्माषपादः उत्तेजितः। ('कल्माषपाद'-नामकः लेखः अवलोक्यताम्।) iii) विश्वामित्रेण तपसा ब्राह्मणत्वम् अर्जितम्। (महाभारतस्य शल्यपर्वणः चत्वारिंशस्य अध्यायस्य द्वादशे श्लोके वर्णितम्।) iv) महाभारतस्य आदिपर्वणः द्वाविंशत्यधिकशततमस्य अध्यायस्य एकपञ्चाशे श्लोके उल्लिखितम् यत् अर्जुनस्य जन्मोत्सवे विश्वामित्रः उपस्थितः इति। v) विश्वामित्रस्य प्रेरणया कल्माषपादेन वसिष्ठस्य सर्वे पुत्राः हताः। (महाभारतस्य आदिपर्वणः पञ्चसप्तत्यधिकशततमस्य अध्यायस्य एकचत्वारिंशे श्लोके वर्णितम्।) vi) कौशिकी-नद्याः तटे स्थिते एकस्मिन् स्थाने एव विश्वामित्रेण ब्राह्मणत्वम् प्राप्तम्। (महाभारतस्य वनपर्वणः सप्ताशीतितमस्य अध्यायस्य त्रयोदशे श्लोके वर्णितम्।) vii) एकदा विश्वामित्रेण स्वपुत्रैः च उत्पलवने यज्ञः अनुष्ठितः। (महाभारतस्य वनपर्वणः सप्ताशीतितमस्य अध्यायस्य पञ्चदशे श्लोके वर्णितम्।) viii) एकदा कन्याकुब्जनामके स्थाने विश्वामित्रेण इन्द्रेण सह सोमः पीतः। तदनन्तरम् उद्घोषितम् यत् विश्वामित्रः अतः परम् क्षत्रियः न, अपि तु ब्राह्मणः इति। (महाभारतस्य वनपर्वणः सप्ताशीतितमस्य अध्यायस्य सप्तदशे श्लोके वर्णितम्।) ix) एकदा वसिष्ठस्य वेषेण आगतेन धर्मदेवेन सः विश्वामित्रः परीक्षितः, यः स्वशिरसि अन्नम् धृत्वा तत्र शतम् वर्षाणि स्थितः। ('गालव'-नामकस्य लेखस्य तृतीयः अनुच्छेदः अवलोक्यताम्।) x) भारतयुद्धस्य समये विश्वामित्रः रणभूमिम् प्रविष्टः। तेन च द्रोणः तत्क्षणम् युद्धात् विरमितः। (महाभारतस्य द्रोणपर्वणः नवत्यधिकशततमस्य अध्यायस्य पञ्चत्रिंशे श्लोके वर्णितम्।) xi) उत्तरदेशानाम् मुनीनाम् मध्ये विश्वामित्रः प्रमुखतमः मतः। (महाभारतस्य शान्तिपर्वणः अष्टाधिकद्विशततमस्य अध्यायस्य त्रयस्त्रिंशे श्लोके वर्णितम्।) xii) शरशय्यायाम् शयानम् भीष्मम् द्रष्टुम् आगतेषु मुनिषु विश्वामित्रः अपि एकः। (महाभारतस्य अनुशासनपर्वणः षड्विंशस्य अध्यायस्य पञ्चमे श्लोके वर्णितम्।) xiii) एकदा विश्वामित्रेण वृषादर्भये उत्कोचस्य अपायाः कथिताः। (महाभारतस्य अनुशासनपर्वणः त्रिनवतितमस्य अध्यायस्य त्रिचत्वारिंशे श्लोके वर्णितम्।) xiv) एकदा विश्वामित्रेण धर्मस्य रहस्यानि व्याख्यातानि। (महाभारतस्य अनुशासनपर्वणः षड्विंशत्यधिकशततमस्य अध्यायस्य पञ्चत्रिंशे श्लोके वर्णितम्।) xv) यदा वृष्णिवंशस्य अन्तः आसन्नः, तदा लोहमुसलजननाय साम्बम् शप्तवत्सु मुनिषु विश्वामित्रः अपि एकः। (महाभारतस्य मौसलपर्वणः प्रथमस्य अध्यायस्य पञ्चदशे श्लोके वर्णितम्।)
