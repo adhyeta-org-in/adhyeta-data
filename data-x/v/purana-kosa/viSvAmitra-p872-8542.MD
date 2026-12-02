@@ -74,28 +74,9 @@
 
 बहुवर्षानन्तरम् मालवदेशे यज्ञसेन-नाम्नः ब्राह्मणस्य पुत्रत्वेन कालनेमिः जातः। अस्य कालनेमेः श्रीदत्तः नाम पुत्रः जातः। एकदा वने दैवात् एताम् राक्षसीम् दृष्टवता श्रीदत्तेन सा केशेषु गृहीता। तत्क्षणम् तया स्वकीयम् मूलरूपम् प्राप्तम्। (कथासरित्सागरस्य कथामुखलम्बकस्य द्वितीयस्य तरङ्गस्य अनुसारेण)।
 
-<div n="NI"/>12) {%Stealing the flesh of a dog.%} Once, at the end of
-Tretā Yuga and the beginning of Dvāpara Yuga,
-there was no rain for twelve years. Famine prevailed
-every-where. The people were in utter want and misery.
-Hermits left their hermitages and wandered about. In
-a crowd Viśvāmitra lost his wife and children and
-entered a forest and travelled all alone. He entered the
-hut of a low-caste (Paraya) and begged for food. But
-none of them even talked to him. He again requested
-for something to eat. Nobody cared for him. The her-
-mit fell on the veranda due to weakness.
+12) श्वमांसचौर्यम्। एकदा त्रेतायुगान्ते द्वापरयुगारम्भे च द्वादशवर्षपर्यन्तम् वृष्टिः न अभूत्। सर्वत्र दुर्भिक्षम् प्रवृत्तम्। जनाः परमे अभावे दुःखे च अभूवन्। मुनयः स्वाश्रमान् त्यक्त्वा इतस्ततः भ्रान्ताः। जनसम्मर्दे विश्वामित्रः स्वपत्नीपुत्रैः वियुक्तः। सः विश्वामित्रः वनम् प्रविश्य एकाकी भ्रान्तः। कस्यचित् चाण्डालस्य कुटीरम् प्रविश्य तेन भोजनम् याचितम्। परम् तेषु न केनापि सः सम्भाषितः। तेन पुनः भोजनम् किञ्चित् प्रार्थितम्। न केनापि सः आदृतः। मुनिः दौर्बल्यात् अलिन्दे पतितः।
 
-<div n="NI"/>Viśvāmitra saw in the hut some decayed flesh and intes-
-tine of a dog placed in a corner of the kitchen. He de-
-cided to steal some of it to appease his hunger. The
-Caṇḍālas slept when the night advanced. But the lord
-of the house lay pretending to sleep. Viśvāmitra slowly
-entered the kitchen, and opened the pot in which the
-intestine of the dog was kept. The owner of the house
-asked, “Who is that?” Viśvāmitra replied that he had
-stolen because of his hunger. The eyes of the caṇḍāla
-were filled with tears because of pity. He said:
+विश्वामित्रेण कुटीरे पाकशालायाः कोणे निहिते शुनः किञ्चित् पूतिमांसम् अन्त्रम् च दृष्टे। तेन स्वक्षुधम् शमयितुम् ताभ्याम् किञ्चित् चोरणम् निश्चितम्। रात्रौ प्रवृद्धायाम् चाण्डालाः सुप्ताः। परम् गृहस्वामी निद्राम् नाटयन् शयितः। शनैः पाकशालाम् प्रविश्य विश्वामित्रेण तत् श्वान्त्रगर्भम् पात्रम् उद्घाटितम्। गृहस्वामिना पृष्टम्, 'कः एषः?' इति। विश्वामित्रेण प्रत्युक्तम्, 'क्षुधया मया चोरितम्' इति। करुणया चाण्डालस्य नेत्रे अश्रुभिः पूर्णे। तेन उक्तम्—
 
 <Poem>“Dog is lower than jackal,
 That is what men say,
