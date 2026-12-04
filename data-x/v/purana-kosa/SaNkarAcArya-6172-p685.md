@@ -52,20 +52,8 @@
 
 किन्तु भारतीदेव्या तर्कितम् शास्त्रार्थे शङ्करेण स्वपतेः पराजयः पर्याप्तः न अस्ति इति। तया शङ्करः स्वपराजयाय अपि समाहूतः। ततः शङ्करेण तत् समाह्वानम् स्वीकृतम्। विविधेषु शास्त्रेषु प्रतिपादितान् बहून् विषयान् अधिकृत्य शास्त्रार्थाः कृताः। शङ्करेण ते सर्वे शास्त्रार्थाः जिताः। अन्ततः भारतीदेव्या स्वतर्कप्रसङ्गे कामशास्त्रसम्बद्धाः केचन विषयाः प्रस्तुताः। तस्मिन् विषये आत्मनः पर्याप्तम् पाण्डित्यम् न अस्ति, यतः तेन शैशवे एव सन्न्यासः स्वीकृतः इति शङ्करेण स्वीकृतम्। किन्तु तेन सा उक्ता ‘यदि एतदर्थम् मह्यम् आवश्यकः अवकाशः दीयेत, तर्हि अहम् तस्मिन् विषये अपि शास्त्रार्थम् कुर्याम्’ इति। भारतीदेव्या तस्मै एतदर्थम् अवकाशः दत्तः। ततः सः शास्त्रार्थः विलम्बितः। शङ्करः कामशास्त्रस्य अध्ययनाय सन्नद्धः अभूत्। तस्मिन् एव समये अमरुकनामकः एकः राजा मृतः। विशिष्टरक्षणाय स्वशिष्यान् आदिश्य शङ्करः योगशक्त्या अमरुकस्य मृतशरीरम् प्रविष्टः। सः मृतः राजा पुनः जीवितः अभूत्। तस्य प्रजाः एतेन अद्भुतेन वृत्तान्तेन अतीव प्रसन्नाः अभूवन्। एवम् अमरुकनृपस्य शरीरम् प्रविष्टः शङ्करः सर्वान् राजभोगान् अनुभवन् राजप्रासादे उषितः। तेन राजप्रासादे स्थिताभ्यः राज्ञीभ्यः कामशास्त्रविषये वैयावहारिकः अनुभवः लब्धः। जनैः पुनर्जीवितः अमरुकनृपः श्रेयान् बुद्धिमत्तरः च दृष्टः। नृपस्य शरीरे स्थितः आत्मा कस्यचित् अन्यस्य अस्ति इति मन्त्रिभिः शङ्कितम्। सः आत्मा कस्यचित् योगिनः स्यात् इति मत्वा मन्त्रिभिः कस्यचित् योगिनः मृतशरीरस्य अन्वेषणाय देशस्य विविधान् भागान् प्रति चराः प्रेषिताः। तैः चरैः शङ्करस्य शरीरम् लब्धम्। यदा तत् शरीरम् दहनाय चितायाम् स्थापितम् अभूत्, तदा शङ्करस्य शिष्याः राजप्रासादे अमरुकनृपम् उपगताः। तैः शिष्यैः तस्मै एते वृत्तान्ताः निवेदिताः। तत्क्षणम् शङ्करः तत् राजशरीरम् त्यक्त्वा तदानीम् चितायाम् शयानम् स्वकीयम् शरीरम् प्रविष्टः। सः श्रीलक्ष्मीनरसिंहम् प्रार्थ्य ज्वलन्त्याः चितायाः बहिः निर्गतः।  
 
-
-<div n="NI"/>14) {%Mother's death.%} Śaṅkara now knew that it was time
-for his mother's death. According to his promise to
-her that he would be by her side at the time of her
-death Śaṅkara returned to Kālaṭi. His mother expired,
-and he made arrangements for cremation. But his rela-
-tions did not cooperate with him and argued that it was
-against the injunctions in the Śāstras for a son, who had
-taken to sannyāsa, to perform the cremation etc. of his
-mother. At last, Śaṅkara had to cremate his mother by
-himself without others' help. He made a pyre with plan-
-tain stems in the compound of his house, and cut his
-mother's corpse into pieces, carried the pieces to the
-funeral pyre and thus cremated the body.
+14) मातुः मरणम्। स्वमातुः मरणकालः आसन्नः अस्ति इति शङ्करेण तदानीम् ज्ञातम्। तस्याः मरणकाले तस्याः पार्श्वे स्थानाय तस्यै कृतायाः स्वप्रतिज्ञायाः अनुसारेण शङ्करः कालटिम् प्रत्यागतः। तस्य माता दिवङ्गता। ततः शङ्करेण दाहसंस्काराय सज्जता कृता। किन्तु तस्य बान्धवैः तस्य साहाय्यम् न कृतम्। तत्र सन्न्यासिना पुत्रेण स्वमातुः दाहसंस्कारादिकरणम् शास्त्रविरुद्धम् अस्ति इति तेषाम् तर्कः आसीत्। अन्ततः अन्येषाम् साहाय्यम् विना शङ्करेण स्वयम् एव स्वमातुः दाहसंस्कारः कृतः। तेन स्वगृहस्य प्राङ्गणे कदलीस्तम्भैः चिता निर्मिता। ततः तेन स्वमातुः शवम् खण्डशः छित्त्वा तानि खण्डानि चिताम् नीत्वा शरीरम् दग्धम्।
+  
 <div n="NI"/>15) {%Triumphal tour.%} After the cremation of his mother
 Śaṅkara set out on his triumphal tour of the country.
 He is believed to have travelled throughout India three
@@ -105,8 +93,5 @@ two. Some scholars believe that he disappeared in a
 cave at Kedāra while certain others hold the view that
 he ascended the Sarvajñapīṭha (the omniscient state) at
 Kāñcī and spent his closing days there.
-<div n="NI"/>16) {%His works.%} The literary compositions of Śaṅkara may
-be classified into four divisions, viz, Bhāṣyas (comment-
-aries), original works, hymns to various deities, and
-mantras.
-<LEND>
+  
+16) तस्य कृतयः। शङ्करस्य कृतयः चतुर्धा विभज्यन्ते। तद्यथा - भाष्याणि, स्वतन्त्रग्रन्थाः, विविधदेवस्तोत्राणि, मन्त्राः च इति।
