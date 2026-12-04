@@ -7,25 +7,11 @@
 4) गुरुसान्निध्यम्। सप्तवर्षप्रायः शङ्करः गुरोः अन्वेषणाय उत्तरदिशम् प्रति प्रस्थितः। नर्मदातटे च तेन शङ्करेण श्रीगौडपाद-शिष्यः गोविन्दभगवत्पादः दृष्टः। भगवत्पादः बहुभिः विद्वद्भिः परिवृतः गुहायाम् उपविष्टः। तम् उपसृत्य शङ्करेण सः शिष्यत्वेन स्वीकाराय सन्न्यासदानाय च प्रार्थितः। शङ्करस्य प्रार्थना स्वीकृता।
   
 5) जलप्लावननियन्त्रणम्। शङ्करे आश्रमे वसति एका अद्भुता घटना घटिता। नर्मदा नदी उच्छलिता, तस्याः तटे स्थिताः कुटीराः च जले निमज्जनोन्मुखाः जाताः। जनाः भीताः। ततः शङ्करेण स्वकमण्डलुः (सन्न्यासिनः जलार्थम् यत् पात्रम् स्वसमीपे धारयन्ति तत्) स्थापितः, जलाकर्षणमन्त्रः च जपितः। तत्क्षणम् एव तटान् आप्लावितवत् जलम् नदीम् प्रति प्रत्यावृत्तम्। जनाः तेषाम् कुटीराः च रक्षिताः। तदनन्तरम् तस्य गुरुणा शङ्करः काशीम् गत्वा तत्र वासाय, प्रस्थानत्रयस्य अर्थात् ब्रह्मसूत्राणाम् उपनिषदाम् गीतायाः च भाष्याणाम् लेखनाय च उक्तः।
+
+6) चण्डालगुरुः।
+
+चण्डालवेषेण काश्याम् शङ्करस्य समीपम् शिवस्य गमनम् तथा शङ्करेण तस्य स्वागतम् अधिकृत्य एका कथा अस्ति। एकदा प्रभाते शङ्करः गङ्गायाम् स्नात्वा विश्वनाथमन्दिरम् प्रत्यागतः। एकः चण्डालः स्वमृगयाकुक्कुरैः सुरापात्रेण च सह शङ्करस्य विपरीतदिशः अग्रे आगतः। तदा शङ्करेण सः चण्डालः स्वमार्गात् अपसरणाय उक्तः। तत्क्षणम् चण्डालेन पृष्टम् ‘देहः वा आत्मा वा, कतरः मार्गात् अपसरेत्। सर्वेषाम् देहः रक्तमांसास्थ्यादिभिः निर्मितः अस्ति। तस्य रचना अपि समाना अस्ति। किन्तु आत्मा सार्वत्रः सर्वव्यापी अस्ति। कम् — अनयोः कतरम् — त्वम् स्वमार्गात् अपसरणाय वदसि’ इति। उपर्युक्तात् उत्तरात् सः चण्डालः असाधारणः पुरुषः अस्ति इति शङ्करेण ज्ञातम्। वस्तुतः सः चण्डालवेषधारी शिवः अभूत्। शङ्करः तस्य पुरतः दण्डवत् प्रणतः। ईश्वरम् चिन्तयता शङ्करेण उक्तम् ‘लब्धब्रह्मज्ञानः सर्वैक्यचेतनासम्पन्नः जनः मम गुरुः अस्ति, सः ब्राह्मणः वा भवतु चण्डालः वा’ इति। 
   
-<div n="NI"/>6) {%Padmapāda.%} Accordingly Śaṅkara went to Kāśī. It
-was there that he took as his first disciple Viṣṇuśarman,
-a young man from the Cola region of the country.
-Śaṅkara called him Sanandana. Afterwards other disci-
-ples also came in. But, gradually jealousies cropped
-up in the ranks of the disciples. The other disciples of
-Śaṅkara thought that the latter was partial towards
-Sanandana and showed special affection and regards
-to him. Śaṅkara then decided to prove to the others
-that Sanandana was a disciple of exceptional talents and
-merits. One day Śaṅkara was bathing with his other
-disciples in the Gaṅgā, and he called Sanandana who
-was on the other side of the river to go to him. Sanan-
-dana walked on the surface of the water to his Guru,
-and as he took each step a lotus flower appeared beneath
-and held him up from sinking into the water. From
-that day onwards he came to be called Padmapāda,
-and his colleagues also realised his greatness.
 <div n="NI"/>7) {%Hastāmalaka.%} Hastāmalaka was one of the best disci-
 ples of Śaṅkara. There is a story about his becoming
 Śaṅkara's disciple. He was born dumb. His father,
@@ -49,39 +35,11 @@ berry in one's palm.
 
 तोटकाचार्यः हस्तामलकात् अचिरात् अनन्तरम् आगतः शिष्यः अभूत्। तोटकाचार्यनाम्नः पृष्ठतः एका कथा अस्ति। अयम् शिष्यः शङ्करम् स्तुवन् पद्यरूपेण शिष्यत्वप्रार्थनया सह तम् उपागतः। तानि पद्यानि कठिने तोटकवृत्ते रचितानि। तैः पद्यैः शङ्करः अत्यन्तम् आकृष्टः। ततः शङ्करेण सः प्रार्थी शिष्यत्वेन स्वीकृतः। तस्य वास्तवम् नाम कलानाथः अभूत्। किन्तु तोटकवृत्ते कलानाथेन रचितानि पद्यानि विचार्य गुरुणा सः तोटकाचार्यः अभिहितः।
   
-<div n="NI"/>9) {%The Caṇḍālaguru.%} There is a story about Śiva going
-to Śaṅkara at Kāśī in the guise of a Caṇḍāla and
-Śaṅkara receiving him. One morning Śaṅkara, after
-bathing in the Gaṅgā, was returning to the Viśvanātha
-temple. A Caṇḍāla with his hunting dogs and a pot of
-liquor was advancing from the opposite direction of
-Śaṅkara, who asked the former to move away from his
-path. Immediately the Caṇḍāla asked, which, the
-body or soul, is to remove itself from the path? The
-body of everybody is composed of blood, flesh, bones
-etc; the constitution of it also is the same. But, the
-Ātman is universal and omnipresent. Whom-which of
-the two-are you asking to move away from your path?
-Śaṅkara realised from the above answer that the Caṇḍāla
-was an extraordinary person. In fact, it was Siva, who
-had disguised himself as a Caṇḍāla. Śaṅkara prostrated
-before him. Śaṅkara thought about God saying that
-he who had attained Brahman and the consciousness
-of oneness with all, was his Guru, whether he be a
-Brahmin or a Caṇḍāla.
-<div n="NI"/>10) {%Derisive of the grammarian.%} Śaṅkara has composed
-a hymn named Mohamudgara, in which he ridicules a
-grammarian. One day walking along a street in Kāśī
-Śaṅkara saw a grammarian learning by rote rules of
-grammar, and then he composed the very sweet and beauti-
-ful poem—Bhaja Govindam—to reveal the foolishness
-of the grammarian repeating the useless rules of gram-
-mar. By the very first verse of the poem Śaṅkara revealed
-the following truth: “Oh! fool! worship Govinda
-(Bhaja Govindam) meditate upon Him. You meditate
-upon Govinda realising the truth that when death
-approaches, the grammatical sūtra “Ḍukṛñ Karaṇe” will
-not come to your aid.”
+9) 
+
+10) वैयाकरणोपहासः।
+
+शङ्करेण मोहमुद्गरनामकम् एकम् स्तोत्रम् रचितम् यस्मिन् सः एकम् वैयाकरणम् उपहसति। एकदा काश्याः वीथ्याम् चलता शङ्करेण व्याकरणनियमान् कण्ठस्थीकुर्वन् एकः वैयाकरणः दृष्टः। तदा शङ्करेण निरर्थकान् व्याकरणनियमान् आवर्तयतः तस्य वैयाकरणस्य मूर्खताम् प्रकटयितुम् ‘भज गोविन्दम्’ इति नाम अतीव मधुरम् सुन्दरम् काव्यम् रचितम्। तस्य काव्यस्य प्रथमेन एव श्लोकेन शङ्करेण इदम् सत्यम् प्रकटितम् ‘हे मूढ! गोविन्दम् भज (भज गोविन्दम्), तम् ध्याय। यदा मृत्युः समीपम् आगमिष्यति, तदा “डुकृञ् करणे” इति व्याकरणसूत्रम् तव साहाय्याय न आगमिष्यति इति इदम् सत्यम् अवगत्य त्वम् गोविन्दम् ध्याय’ इति।
 
 11) व्यासदर्शनम्।  
 चण्डालवेषेण शङ्करस्य पुरतः आविर्भूतेन शिवेन सः शङ्करः बदरिकाश्रमगमनाय उक्तः। तदनुसारम् तत्र गत्वा शङ्करेण व्यासः दृष्टः। तत्र एव शङ्करः स्वस्य परमगुरुणा गोविन्दपादेन सह मिलितः। सः व्यासगोविन्दपादयोः आशीर्वादेन सह काशीम् प्रत्यागतः। ततः सः ग्रन्थरचनायाम् प्रवृत्तः।
