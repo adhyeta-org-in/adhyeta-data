@@ -87,13 +87,11 @@ the following truth: “Oh! fool! worship Govinda
 upon Govinda realising the truth that when death
 approaches, the grammatical sūtra “Ḍukṛñ Karaṇe” will
 not come to your aid.”
-<div n="NI"/>11) {%Saw Vyāsa.%} Śiva, when he appeared in the guise
-of a Caṇḍāla to Śaṅkara, had asked him to visit Badari-
-kāśrama, and accordingly he went there and visited
-Vyāsa. It was there that Śaṅkara met his supreme
-preceptor, Govindapāda. He returned to Kāśī with the
-blessings of Vyāsa and Govindapāda and engaged him-
-self in the writing of books.
+
+11) व्यासदर्शनम्।  
+चण्डालवेषेण शङ्करस्य पुरतः आविर्भूतेन शिवेन सः शङ्करः बदरिकाश्रमगमनाय उक्तः। तदनुसारम् तत्र गत्वा शङ्करेण व्यासः दृष्टः। तत्र एव शङ्करः स्वस्य परमगुरुणा गोविन्दपादेन सह मिलितः। सः व्यासगोविन्दपादयोः आशीर्वादेन सह काशीम् प्रत्यागतः। ततः सः ग्रन्थरचनायाम् प्रवृत्तः।
+
+check this
 
 12) शङ्करस्य आयुः।
 
