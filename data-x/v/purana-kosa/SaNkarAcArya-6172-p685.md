@@ -44,16 +44,11 @@ disciple of his. The boy was given sannyāsa under
 the name Hastāmalaka the meaning of which word is
 he who is in possession of knowledge like the goose-
 berry in one's palm.
-[Page686-a+ 64]
-<div n="NI"/>8) {%Toṭakācārya.%} Toṭakācārya was a disciple, who came
-soon after Hastāmalaka. The name Toṭakācārya has a
-story behind it. This disciple approached Śaṅkara with
-his request for discipleship in verse praising the latter.
-The verses were composed in the difficult toṭaka metre.
-The verses attracted Śaṅkara very much and he took the
-applicant as disciple. His real name was Kalānātha, but
-the Guru named him Toṭakācārya in view of his verses
-in that metre.
+
+8) तोटकाचार्यः।
+
+तोटकाचार्यः हस्तामलकात् अचिरात् अनन्तरम् आगतः शिष्यः अभूत्। तोटकाचार्यनाम्नः पृष्ठतः एका कथा अस्ति। अयम् शिष्यः शङ्करम् स्तुवन् पद्यरूपेण शिष्यत्वप्रार्थनया सह तम् उपागतः। तानि पद्यानि कठिने तोटकवृत्ते रचितानि। तैः पद्यैः शङ्करः अत्यन्तम् आकृष्टः। ततः शङ्करेण सः प्रार्थी शिष्यत्वेन स्वीकृतः। तस्य वास्तवम् नाम कलानाथः अभूत्। किन्तु तोटकवृत्ते कलानाथेन रचितानि पद्यानि विचार्य गुरुणा सः तोटकाचार्यः अभिहितः।
+  
 <div n="NI"/>9) {%The Caṇḍālaguru.%} There is a story about Śiva going
 to Śaṅkara at Kāśī in the guise of a Caṇḍāla and
 Śaṅkara receiving him. One morning Śaṅkara, after
@@ -101,27 +96,10 @@ check this
 
 पण्डिताः शङ्करमण्डनमिश्रयोः विवादम् वा शास्त्रार्थम् वा शङ्करस्य जीवने अत्यन्तम् महत्त्वपूर्णाम् घटनाम् मन्यन्ते। उपर्युक्तेन विवादेन सम्बद्धाः तिस्रः घटनाः — शङ्करस्य कुमारिलभट्टेन सह मेलनम्, तेन मण्डनमिश्रस्य पराजयः, अन्यस्य जनस्य मृतशरीरे तस्य प्रवेशः च — उपलभ्यन्ते।
 
-<div n="NI"/>{%A: Meeting with Kumārilabhaṭṭa.%} Śaṅkara's object was
-to expose the defects and draw-backs in Pūrvamīmāṃsā
-(the ritual part of the Vedas). Kumārilabhaṭṭa was the
-most competent person for a discussion on the subject.
-Śaṅkara, for this purpose, went to Prayāga from Kāśī.
-But, Kumārilabhaṭṭa was not in a condition fit for dis-
-cussion. He was slowly burning himself to death in a
-heap of paddy husk set on fire. He courted this punish-
-ment voluntarily to atone for a wrong he had commit-
-ted. Years back he had put on Buddhistic attire and
-studied the secrets of Buddhistic religion from its precep-
-tors with the object of refuting that religion. Kumā-
-rilabhaṭṭa had great faith in Karmakāṇḍa, and he
-therefore, decided that it was his duty to make a tone-
-ment for the wrong he had purposely done according
-to injunctions laid down in Karmakāṇḍa. Śaṅkara was
-very sorry to find Kumārilabhaṭṭa in this condition in
-which discussion could not be held with him on the
-defects of Pūrvamīmāṃsā. Kumārilabhaṭṭa directed
-Śaṅkara to the great scholar, Maṇḍanamiśra at Māhiṣ-
-matī for a discussion on Pūrvamīmāṃsā.
+अ) कुमारिलभट्टेन सह मेलनम्।
+
+शङ्करस्य उद्देश्यम् पूर्वमीमांसायाम् (वेदानाम् कर्मकाण्डभागे) दोषाणाम् न्यूनतानाम् च प्रकटनम् अभूत्। कुमारिलभट्टः एतस्मिन् विषये शास्त्रार्थाय योग्यतमः पुरुषः अभूत्। शङ्करः एतदर्थम् काश्याः प्रयागम् गतः। किन्तु कुमारिलभट्टः शास्त्रार्थयोग्यायाम् अवस्थायाम् न अभूत्। तेन शनैः शनैः प्रज्वालिते धान्यतुषराशौ मरणपर्यन्तम् स्वदेहः दग्धः। स्वकृतस्य अपराधस्य प्रायश्चित्तम् कर्तुम् तेन स्वेच्छया एषः दण्डः स्वीकृतः। बहुभ्यः वर्षेभ्यः पूर्वम् बौद्धधर्मस्य खण्डनोद्देशेन तेन बौद्धवेषम् धृत्वा तद्गुरुभ्यः तस्य रहस्यानि अधीतानि। कुमारिलभट्टस्य कर्मकाण्डे महती श्रद्धा अभूत्। अतः स्वयम् बुद्धिपूर्वकम् कृतस्य अपराधस्य कर्मकाण्डे विहितानाम् नियमानाम् अनुसारेण प्रायश्चित्तकरणम् स्वस्य कर्तव्यम् अस्ति इति तेन निश्चितम्। एतादृश्याम् पूर्वमीमांसा-दोष-शास्त्रार्थ-अयोग्यायाम् अवस्थायाम् कुमारिलभट्टम् दृष्ट्वा शङ्करः अतीव दुःखितः अभूत्। कुमारिलभट्टेन शङ्करः पूर्वमीमांसाविषये शास्त्रार्थाय माहिष्मतीस्थस्य महापण्डितस्य मण्डनमिश्रस्य समीपम् प्रेषितः।
+
 <div n="NI"/>{%B. Maṇḍanamiśra defeated.%} When Śaṅkara reached
 Maṇḍanamiśra's house a ceremony connected with
 obsequies was being conducted there. The door for
