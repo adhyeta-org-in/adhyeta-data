@@ -46,55 +46,13 @@
 आ) मण्डनमिश्रस्य पराजयः।
 
 यदा शङ्करः मण्डनमिश्रस्य गृहम् उपगतः, तदा तत्र श्राद्धसम्बद्धः एकः विधिः अनुष्ठीयमानः अभूत्। गृहस्य प्रवेशद्वारम् पिहितम् अभूत्। शङ्करः स्वयोगशक्त्या गृहम् प्रविष्टः। ततः तेन मण्डनमिश्राय स्वस्य आगमनस्य उद्देश्यम् प्रकटितम्। तदा मण्डनमिश्रेण शङ्करस्य प्रस्तावः स्वीकृतः। तदनुसारम् तयोः मध्ये शास्त्रार्थः आरब्धः। मण्डनमिश्रस्य पत्नी स्वतः एव महती विदुषी भारतीदेवी तस्मिन् शास्त्रार्थे मध्यस्था अभूत्। शास्त्रार्थस्य आरम्भात् पूर्वम् तया उभयोः वादिनोः कण्ठे एकैका पुष्पमाला अर्पिता। तथा तया उद्घोषितम् ‘यस्य कण्ठे स्थिता माला प्रथमम् म्लाना भविष्यति, सः शास्त्रार्थे पराजितः मन्तव्यः’ इति। सः शास्त्रार्थः बहूनि दिनानि अनुवृत्तः। ततः मण्डनमिश्रस्य कण्ठे स्थितायाम् मालायाम् म्लानिलक्षणानि प्रादुर्भूतानि। शास्त्रार्थस्य नियमानाम् निबन्धानाम् च अनुसारेण मण्डनमिश्रेण पराजयः स्वीकृतः। तेन शङ्करस्य शिष्यत्वम् स्वीकृतम्।
-  
-<div n="NI"/>{%C. Parakāyapraveśa (Entering the dead body of another%}
-{%person).%} But, Bhāratīdevī argued that it was not enough
-that Śaṅkara had defeated her husband in debate. She
-challenged him to defeat her as well, and Śaṅkara
-accepted the challenge. Many topics dealt with in
-the various Śāstras were debated upon and Śaṅkara
-won all those debates. Ultimately Bhāratīdevī raised
-certain points connected with the science of sexual
-love in the course of her arguments. Śaṅkara admitted
-that he did not possess sufficient mastery over the
-subject as he had taken himself to sannyāsa even from
-infancy. But, he told her that if he was allowed neces-
-sary time for it he would debate on that topic also.
-[Page687-a+ 65]
-Bhāratīdevī granted him time for it and the debate
-was adjourned.
-<div n="NI"/>Śaṅkara prepared himself for the study of the science
-of sexual love. Just at that time a King called Amaruka
-died. After asking his disciples to take especial care
-of his body Śaṅkara entered by yogic power the dead
-body of Amaruka. The dead King came back to
-life and his people felt very happy about the mysteri-
-ous happening. Śaṅkara, who had thus entered the
-body of King Amaruka, lived in the palace enjoying
-all royal pleasures. He gained practical experience
-in the matter of sexual love from the queens in the
-palace. People found the resurrected King Amaruka
-to be better and more intelligent. The ministers suspect-
-ed that the soul which dwelt in the body of the king
-was of some one else. Under the impression
-that it might be that of some yogin the ministers
-deputed agents to various parts of the country to find
-out if there was anywhere the dead body of a yogī, and
-they found out Śaṅkara's body. It was about to be
-burnt on the pyre when the disciples of Śaṅkara met
-King Amaruka at the palace and informed him about
-these developments. Immediately Śaṅkara quitted
-his royal body and entered his own body now lying on
-the funeral pyre. He prayed to Śrīlakṣmīnarasiṃha and
-came out from the burning pyre.
-<div n="NI"/>Śaṅkara returned immediately to Maṇḍanamiśra's
-house and the debate was started again. Bhāratīdevī
-realised that Śaṅkara could not be defeated in topics
-related to the science of sex. Thus Śaṅkara gained
-absolute victory in his debate with Maṇḍanamiśra, who
-then requested the former to grant him sannyāsa and
-accept him as a disciple. Śaṅkara did so. Bhāratīdevī
-too followed her husband in accepting sannyāsa.
+**Corrected text (स):**
+
+इ) परकायप्रवेशः (परस्य मृतशरीरे प्रवेशः)।
+
+किन्तु भारतीदेव्या तर्कितम् शास्त्रार्थे शङ्करेण स्वपतेः पराजयः पर्याप्तः न अस्ति इति। तया शङ्करः स्वपराजयाय अपि समाहूतः। ततः शङ्करेण तत् समाह्वानम् स्वीकृतम्। विविधेषु शास्त्रेषु प्रतिपादितान् बहून् विषयान् अधिकृत्य शास्त्रार्थाः कृताः। शङ्करेण ते सर्वे शास्त्रार्थाः जिताः। अन्ततः भारतीदेव्या स्वतर्कप्रसङ्गे कामशास्त्रसम्बद्धाः केचन विषयाः प्रस्तुताः। तस्मिन् विषये आत्मनः पर्याप्तम् पाण्डित्यम् न अस्ति, यतः तेन शैशवे एव सन्न्यासः स्वीकृतः इति शङ्करेण स्वीकृतम्। किन्तु तेन सा उक्ता ‘यदि एतदर्थम् मह्यम् आवश्यकः अवकाशः दीयेत, तर्हि अहम् तस्मिन् विषये अपि शास्त्रार्थम् कुर्याम्’ इति। भारतीदेव्या तस्मै एतदर्थम् अवकाशः दत्तः। ततः सः शास्त्रार्थः विलम्बितः। शङ्करः कामशास्त्रस्य अध्ययनाय सन्नद्धः अभूत्। तस्मिन् एव समये अमरुकनामकः एकः राजा मृतः। विशिष्टरक्षणाय स्वशिष्यान् आदिश्य शङ्करः योगशक्त्या अमरुकस्य मृतशरीरम् प्रविष्टः। सः मृतः राजा पुनः जीवितः अभूत्। तस्य प्रजाः एतेन अद्भुतेन वृत्तान्तेन अतीव प्रसन्नाः अभूवन्। एवम् अमरुकनृपस्य शरीरम् प्रविष्टः शङ्करः सर्वान् राजभोगान् अनुभवन् राजप्रासादे उषितः। तेन राजप्रासादे स्थिताभ्यः राज्ञीभ्यः कामशास्त्रविषये वैयावहारिकः अनुभवः लब्धः। जनैः पुनर्जीवितः अमरुकनृपः श्रेयान् बुद्धिमत्तरः च दृष्टः। नृपस्य शरीरे स्थितः आत्मा कस्यचित् अन्यस्य अस्ति इति मन्त्रिभिः शङ्कितम्। सः आत्मा कस्यचित् योगिनः स्यात् इति मत्वा मन्त्रिभिः कस्यचित् योगिनः मृतशरीरस्य अन्वेषणाय देशस्य विविधान् भागान् प्रति चराः प्रेषिताः। तैः चरैः शङ्करस्य शरीरम् लब्धम्। यदा तत् शरीरम् दहनाय चितायाम् स्थापितम् अभूत्, तदा शङ्करस्य शिष्याः राजप्रासादे अमरुकनृपम् उपगताः। तैः शिष्यैः तस्मै एते वृत्तान्ताः निवेदिताः। तत्क्षणम् शङ्करः तत् राजशरीरम् त्यक्त्वा तदानीम् चितायाम् शयानम् स्वकीयम् शरीरम् प्रविष्टः। सः श्रीलक्ष्मीनरसिंहम् प्रार्थ्य ज्वलन्त्याः चितायाः बहिः निर्गतः।  
+
+
 <div n="NI"/>14) {%Mother's death.%} Śaṅkara now knew that it was time
 for his mother's death. According to his promise to
 her that he would be by her side at the time of her
