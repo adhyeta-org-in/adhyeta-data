@@ -94,27 +94,11 @@ Vyāsa. It was there that Śaṅkara met his supreme
 preceptor, Govindapāda. He returned to Kāśī with the
 blessings of Vyāsa and Govindapāda and engaged him-
 self in the writing of books.
-<div n="NI"/>12) {%Śaṅkara's age.%} There is a legend about Śaṅkara's
-life. Brahmā had allotted to him only eight years' life.
-Before Śaṅkara left his house at Kālaṭi, a batch of
-sannyāsins including Agastya and Nārada came to the
-house. The sannyāsins, who were pleased with the
-reception accorded to them blessed Śaṅkara to live for
-sixteen years instead of the eight Brahmā had permitted
-him.
-<div n="NI"/>While Śaṅkara was writing books at Muktimaṇḍapa at
-Maṇikarṇikā Ghat in Kāśī Vyāsa came there one day
-in the guise of an old man, and there ensued a lengthy
-discussion between the two. Padmapāda recognised
-Vyāsa in the old man and told him and Śaṅkara thus:
-“How would there be peace and happiness in the world,
-if Śaṅkara, the incarnation of Śiva and Vedavyāsa, the
-[Page686-b+ 64]
-incarnation of Viṣṇu quarrelled with each other?” As
-soon as his identity was revealed thus, Vyāsa admitted
-that Śaṅkara's Bhāṣya on the Brahmasūtras was cor-
-rect and blessed him to live for thirtytwo, instead of
-sixteen years.
+
+12) शङ्करस्य आयुः।
+
+शङ्करस्य जीवनम् अधिकृत्य एका आख्यायिका वर्तते। ब्रह्मणा तस्मै केवलम् अष्टानाम् वर्षाणाम् आयुः निर्धारितम्। शङ्करेण कालटिस्थस्य स्वगृहस्य त्यागात् पूर्वम् अगस्त्यनारदसहितानाम् सन्न्यासिनाम् एकः समूहः तत् गृहम् आगतः। सत्कारेण प्रीणितैः तैः सन्न्यासिभिः ब्रह्मणा अनुमतानाम् अष्टानाम् वर्षाणाम् स्थाने षोडश वर्षाणि जीवितुम् शङ्कराय आशीर्वादः दत्तः। एकदा काश्याम् मणिकर्णिकाघट्टस्य मुक्तिमण्डपे शङ्करे ग्रन्थान् लिखति वृद्धवेषेण व्यासः तत्र आगतः। ततः तयोः मध्ये दीर्घः संवादः प्रवृत्तः। पद्मपादेन तस्मिन् वृद्धे व्यासः अभिज्ञातः। ततः तेन व्यासः शङ्करः च उक्तौ ‘यदि शिवस्य अवतारः शङ्करः विष्णोः अवतारः वेदव्यासः च परस्परम् कलहम् कुर्याताम्, तर्हि लोके शान्तिः सुखम् च कथम् भवेताम्’ इति। एवम् स्वपरिचये प्रकटिते सति शङ्करस्य ब्रह्मसूत्रभाष्यम् समीचीनम् अस्ति इति व्यासेन स्वीकृतम्। ततः व्यासेन षोडशानाम् वर्षाणाम् स्थाने द्वात्रिंशतम् वर्षाणि जीवितुम् शङ्कराय आशीर्वादः दत्तः।
+
 <div n="NI"/>13) {%Controversy between Śaṅkara and Maṇḍanamiśra.%}
 Pandits (scholars) view the controversy or discussion
 between Śaṅkara and Maṇḍanamiśra as the most impor-
