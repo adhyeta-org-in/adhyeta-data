@@ -54,44 +54,8 @@
 
 14) मातुः मरणम्। स्वमातुः मरणकालः आसन्नः अस्ति इति शङ्करेण तदानीम् ज्ञातम्। तस्याः मरणकाले तस्याः पार्श्वे स्थानाय तस्यै कृतायाः स्वप्रतिज्ञायाः अनुसारेण शङ्करः कालटिम् प्रत्यागतः। तस्य माता दिवङ्गता। ततः शङ्करेण दाहसंस्काराय सज्जता कृता। किन्तु तस्य बान्धवैः तस्य साहाय्यम् न कृतम्। तत्र सन्न्यासिना पुत्रेण स्वमातुः दाहसंस्कारादिकरणम् शास्त्रविरुद्धम् अस्ति इति तेषाम् तर्कः आसीत्। अन्ततः अन्येषाम् साहाय्यम् विना शङ्करेण स्वयम् एव स्वमातुः दाहसंस्कारः कृतः। तेन स्वगृहस्य प्राङ्गणे कदलीस्तम्भैः चिता निर्मिता। ततः तेन स्वमातुः शवम् खण्डशः छित्त्वा तानि खण्डानि चिताम् नीत्वा शरीरम् दग्धम्।
   
-<div n="NI"/>15) {%Triumphal tour.%} After the cremation of his mother
-Śaṅkara set out on his triumphal tour of the country.
-He is believed to have travelled throughout India three
-times. Wherever he went he gained friends and also
-made enemies. It was during these tours that he esta-
-blished the four maṭhas (centres) in the four regions
-of the country. Śṛṅgeri in the south, Jaganātha in the
-east, Dvārakā in the west and Badarīnātha in the north
-were the four chief maṭhas established by Śaṅkara and
-they continue to function even to this day.
-<div n="NI"/>The Śiva, Viṣṇu and Devī temples and other Hindu
-religious institutions to be found in India today very
-eloquently proclaim the achievements and unique
-reputation of Śaṅkara. It is traditionally believed that
-Śaṅkara brought five liṅgas from Kailāsa and installed
-them in the five great temples. Muktiliṅga in Kedāra,
-Paraliṅga in the Nīlakaṇṭha temple in Nepal, Mokṣa
-liṅga at Cidambaram, Bhogaliṅga in Śṛṅgeri and
-[Page687-b+ 65]
-Yogaliṅga in Kāñcī are the five liṅgas installed by
-Śaṅkara. The ‘five-in-one’ method of worship was
-also propounded by him. According to this system
-Āditya, Ambikā, Viṣṇu, Gaṇanātha and Maheśvara
-are conjointly worshipped, special importance being
-given by the worshipper to his special deity. Śaṅkara
-appointed one disciple of his each in each of the maṭhas
-as its head and these maṭhas play the most important role
-in the maintenance and propagation of the Advaita philo-
-sophy. The heads of these maṭhas during various periods
-have been reputed Vedāntists and noble souls. Jyotir-
-maṭha in Badarikāśrama, Govardhana pīṭha in Jagan-
-nāthapurī, Śāradā pīṭha in Śṛṅgeri and Kāmakoṭipīṭha
-in Kāñcī are the most important of the Śrī Śaṅkara pīṭhas.
-Having thus completed his philosophic mission or object
-in life Śaṅkara entered mahāsamādhi at the age of thirty-
-two. Some scholars believe that he disappeared in a
-cave at Kedāra while certain others hold the view that
-he ascended the Sarvajñapīṭha (the omniscient state) at
-Kāñcī and spent his closing days there.
+15) दिग्विजययात्रा।
+स्वमातुः दाहसंस्कारात् अनन्तरम् शङ्करः देशस्य दिग्विजययात्रायै प्रस्थितः। विश्वस्यते यत् तेन त्रिवारम् सम्पूर्णस्य भारतस्य यात्रा कृता। यत्र यत्र सः गतः, तत्र तत्र तेन मित्राणि लब्धानि, शत्रवः अपि कृताः। एतासु यात्रासु एव तेन देशस्य चतुर्षु प्रदेशेषु चत्वारः मठाः स्थापिताः। दक्षिणस्मिन् शृङ्गेरी, पूर्वस्मिन् जगन्नाथः, पश्चिमे द्वारका, उत्तरस्मिन् बदरीनाथः च शङ्करेण स्थापिताः चत्वारः प्रमुखाः मठाः अभूवन्। अद्य अपि ते प्रवर्तन्ते। अद्य भारते दृश्यमानानि शिवविष्णुदेवीमन्दिराणि अन्यानि हिन्दूधार्मिकसंस्थानानि च शङ्करस्य सिद्धीः अद्वितीयाम् कीर्तिम् च अतीव स्पष्टतया उद्घोषयन्ति। परम्परागतविश्वासः यत् शङ्करेण कैलासात् पञ्च लिङ्गानि आनीय तानि पञ्चसु महामन्दिरेषु स्थापितानि। केदारे मुक्तिलिङ्गम्, नेपाले नीलकण्ठमन्दिरे परलिङ्गम्, चिदम्बरे मोक्षलिङ्गम्, शृङ्गेर्याम् भोगलिङ्गम्, काञ्च्याम् योगलिङ्गम् च शङ्करेण स्थापितानि पञ्च लिङ्गानि सन्ति। तेन पञ्चायतन-पूजापद्धतिः अपि प्रतिपादिता। एतस्याः पद्धतेः अनुसारेण पूजकेन स्वस्य इष्टदेवतायै विशिष्टे महत्त्वे दत्ते सति आदित्यः, अम्बिका, विष्णुः, गणनाथः महेश्वरः च एकत्र पूज्यन्ते। शङ्करेण एकैकस्मिन् मठे तस्य अध्यक्षत्वेन स्वस्य एकैकः शिष्यः नियुक्तः। एते मठाः अद्वैतदर्शनस्य रक्षणे प्रचारे च महत्त्वपूर्णतमाम् भूमिकाम् निर्वहन्ति। विविधेषु कालेषु एतेषाम् मठानाम् अध्यक्षाः प्रसिद्धाः वेदान्तिनः महात्मानः च अभूवन्। बदरिकाश्रमे ज्योतिर्मठः, जगन्नाथपुर्याम् गोवर्धनपीठम्, शृङ्गेर्याम् शारदापीठम्, काञ्च्याम् कामकोटिपीठम् च श्रीशङ्करपीठेषु प्रमुखतमानि सन्ति। एवम् स्वस्य दार्शनिकम् लक्ष्यम् वा जीवनोद्देश्यम् वा समाप्य शङ्करः द्वात्रिंशद्वर्षवयसि महासमाधिम् प्रविष्टः। केचन विद्वांसः विश्वसन्ति यत् सः केदारे एकस्याम् गुहायाम् अन्तर्हितः। अन्येषाम् तु केषाञ्चन मतम् यत् तेन काञ्च्याम् सर्वज्ञपीठम् (सर्वज्ञतायाः स्थितिम्) आरुह्य स्वस्य अन्तिमदिनानि तत्र यापितानि।
+
   
 16) तस्य कृतयः। शङ्करस्य कृतयः चतुर्धा विभज्यन्ते। तद्यथा - भाष्याणि, स्वतन्त्रग्रन्थाः, विविधदेवस्तोत्राणि, मन्त्राः च इति।
